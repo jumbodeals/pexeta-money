@@ -1,7 +1,10 @@
 // lib/articles/index.ts: register every article here.
 import type { Article } from "./types";
+import { howHomeLoanEmiIsCalculated } from "./how-home-loan-emi-is-calculated";
 
-export const ARTICLES: Article[] = [];
+export const ARTICLES: Article[] = [
+  howHomeLoanEmiIsCalculated,
+];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);
 export const articlesInTopic = (t: string) =>

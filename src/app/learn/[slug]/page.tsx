@@ -6,6 +6,10 @@ import { pillarBySlug, topicBySlug } from "@/lib/topics";
 import ArticleBody from "@/components/ArticleBody";
 import EditorBox from "@/components/EditorBox";
 import { DISCLAIMER_SHORT, EDITOR, SITE_NAME, SITE_URL } from "@/lib/site";
+import { TopicArt, TopicTag } from "@/components/ArticleCard";
+import CalcList from "@/components/CalcList";
+import { PILLAR_TONE } from "@/lib/theme";
+import { Clock } from "lucide-react";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -50,26 +54,42 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         }]
       : []),
   ];
+  const tone = PILLAR_TONE[pillar.slug];
   return (
-    <article className="mx-auto max-w-3xl py-10">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <p className="text-sm">
-        <Link href={`/${pillar.slug}`} className="text-brand">{pillar.name}</Link> ›{" "}
-        <Link href={`/topics/${topic.slug}`} className="text-brand">{topic.name}</Link>
-      </p>
-      <h1 className="mt-2 text-3xl font-extrabold leading-tight">{a.title}</h1>
-      <p className="mt-2 text-sm text-muted">{a.readMinutes} min read</p>
-      <EditorBox date={a.dateModified} />
-      <ArticleBody blocks={a.body} />
-      <p className="mt-8 rounded-lg bg-paper p-4 text-sm text-muted">{DISCLAIMER_SHORT}</p>
-      {related.length > 0 && (
-        <div className="mt-10">
-          <h2 className="text-lg font-bold">More on {topic.name}</h2>
-          <ul className="mt-2 space-y-1">
-            {related.map((r) => <li key={r.slug}><Link href={`/learn/${r.slug}`} className="text-brand hover:underline">{r.title}</Link></li>)}
-          </ul>
+    <div className="mt-6 grid gap-8 lg:grid-cols-12">
+      <article className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-line sm:p-8 lg:col-span-8">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <p className="text-sm">
+          <Link href={`/${pillar.slug}`} className={`font-semibold ${tone.text}`}>{pillar.name}</Link>
+          <span className="text-muted"> › </span>
+          <Link href={`/topics/${topic.slug}`} className={`font-semibold ${tone.text}`}>{topic.name}</Link>
+        </p>
+        <div className="mt-3"><TopicTag topic={a.topic} /></div>
+        <h1 className="headline mt-2 text-3xl font-bold leading-tight sm:text-4xl">{a.title}</h1>
+        <p className="mt-3 text-lg text-muted">{a.excerpt}</p>
+        <p className="mt-3 flex items-center gap-1 text-sm text-muted"><Clock size={14} /> {a.readMinutes} min read</p>
+        <TopicArt topic={a.topic} className="mt-5 h-44" />
+        <EditorBox date={a.dateModified} />
+        <ArticleBody blocks={a.body} />
+        <p className="mt-8 rounded-lg bg-paper p-4 text-sm text-muted">{DISCLAIMER_SHORT}</p>
+      </article>
+
+      <aside className="space-y-6 lg:col-span-4">
+        <div className="sticky top-4 space-y-6">
+          <div>
+            <h2 className="border-b-2 border-navy pb-1 text-sm font-extrabold uppercase tracking-wider">Calculators</h2>
+            <div className="mt-3"><CalcList compact /></div>
+          </div>
+          {related.length > 0 && (
+            <div>
+              <h2 className="border-b-2 border-navy pb-1 text-sm font-extrabold uppercase tracking-wider">More on {topic.name}</h2>
+              <ul className="mt-2 divide-y divide-line">
+                {related.map((r) => <li key={r.slug} className="py-2"><Link href={`/learn/${r.slug}`} className="font-semibold hover:text-brand">{r.title}</Link></li>)}
+              </ul>
+            </div>
+          )}
         </div>
-      )}
-    </article>
+      </aside>
+    </div>
   );
 }

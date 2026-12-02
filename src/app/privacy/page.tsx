@@ -5,8 +5,8 @@ export const metadata: Metadata = { title: "Privacy Policy", alternates: { canon
 
 export default function Privacy() {
   return (
-    <div className="prose-money mx-auto max-w-3xl py-10">
-      <h1 className="text-3xl font-extrabold">Privacy policy</h1>
+    <div className="prose-money mx-auto my-6 max-w-3xl rounded-2xl bg-white p-8 shadow-sm ring-1 ring-line">
+      <h1 className="headline text-4xl font-bold">Privacy policy</h1>
       <p>This policy explains what information {SITE_NAME} collects and how it is used.</p>
       <h2>What we collect</h2>
       <p>You can read every article and use every calculator without an account. Calculator inputs stay in your browser and are not sent to us. If you email us, we receive your email address and message.</p>

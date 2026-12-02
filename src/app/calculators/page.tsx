@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CALCULATORS } from "@/lib/calculators";
+import { CALC_ICON, CALC_TONE } from "@/lib/theme";
 
 export const metadata: Metadata = {
   title: "Free Money Calculators",
@@ -10,15 +11,21 @@ export const metadata: Metadata = {
 
 export default function CalculatorsPage() {
   return (
-    <div className="py-10">
-      <h1 className="text-3xl font-extrabold">Free calculators</h1>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        {CALCULATORS.map((c) => (
-          <Link key={c.slug} href={`/calculators/${c.slug}`} className="rounded-lg border border-line p-5 hover:border-brand">
-            <p className="text-lg font-semibold">{c.name}</p>
-            <p className="mt-1 text-sm text-muted">{c.intro}</p>
-          </Link>
-        ))}
+    <div className="py-6">
+      <h1 className="headline text-4xl font-bold">Free calculators</h1>
+      <div className="mt-6 grid gap-5 sm:grid-cols-2">
+        {CALCULATORS.map((c) => {
+          const Icon = CALC_ICON[c.slug];
+          return (
+            <Link key={c.slug} href={`/calculators/${c.slug}`} className="group overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-line hover:shadow-md">
+              <div className={`flex h-24 items-center justify-between bg-gradient-to-r ${CALC_TONE[c.slug]} px-6 text-white`}>
+                <p className="text-xl font-bold">{c.name}</p>
+                {Icon && <Icon size={40} strokeWidth={1.5} />}
+              </div>
+              <p className="p-5 text-sm text-muted">{c.intro}</p>
+            </Link>
+          );
+        })}
       </div>
     </div>
   );

@@ -6,8 +6,8 @@ export const metadata: Metadata = { title: "Terms of Use", alternates: { canonic
 
 export default function Terms() {
   return (
-    <div className="prose-money mx-auto max-w-3xl py-10">
-      <h1 className="text-3xl font-extrabold">Terms of use</h1>
+    <div className="prose-money mx-auto my-6 max-w-3xl rounded-2xl bg-white p-8 shadow-sm ring-1 ring-line">
+      <h1 className="headline text-4xl font-bold">Terms of use</h1>
       <p>By using {SITE_NAME} you agree to these terms.</p>
       <ul>
         <li>The content is for general education only; see our <Link href="/disclaimer">disclaimer</Link>.</li>

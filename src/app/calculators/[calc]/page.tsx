@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CALCULATORS } from "@/lib/calculators";
 import { EligibilityCalc, EmiCalc, FdCalc, SipCalc } from "@/components/calculators";
+import { CALC_ICON, CALC_TONE } from "@/lib/theme";
 
 const NOTES: Record<string, { how: string[]; c: React.ReactNode }> = {
   "emi-calculator": {
@@ -52,11 +53,14 @@ export default async function CalcPage({ params }: { params: Promise<{ calc: str
   const n = NOTES[slug];
   if (!c || !n) notFound();
   return (
-    <div className="py-10">
-      <h1 className="text-3xl font-extrabold">{c.name}</h1>
-      <p className="mt-2 text-muted">{c.intro}</p>
-      <div className="mt-8">{n.c}</div>
-      <section className="prose-money mt-10 max-w-3xl">
+    <div className="py-6">
+      <div className={`relative overflow-hidden rounded-2xl bg-gradient-to-r ${CALC_TONE[slug]} p-8 text-white`}>
+        <h1 className="headline text-4xl font-bold">{c.name}</h1>
+        <p className="mt-2 text-white/90">{c.intro}</p>
+        {(() => { const Icon = CALC_ICON[slug]; return Icon ? <Icon size={96} strokeWidth={1.2} className="absolute bottom-4 right-6 text-white/30" /> : null; })()}
+      </div>
+      <div className="mt-6 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line">{n.c}</div>
+      <section className="prose-money mt-6 max-w-3xl rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line">
         <h2>How this is calculated</h2>
         {n.how.map((t, i) => <p key={i}>{t}</p>)}
       </section>

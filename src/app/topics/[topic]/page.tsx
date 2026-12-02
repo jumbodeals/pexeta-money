@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { TOPICS, pillarBySlug, topicBySlug } from "@/lib/topics";
 import { articlesInTopic } from "@/lib/articles";
 import ArticleCard from "@/components/ArticleCard";
+import { PILLAR_TONE, TOPIC_ICON } from "@/lib/theme";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -28,10 +29,13 @@ export default async function TopicPage({ params }: { params: Promise<{ topic: s
   const pillar = pillarBySlug(t.pillar)!;
   const list = articlesInTopic(t.slug);
   return (
-    <div className="py-10">
-      <p className="text-sm"><Link href={`/${pillar.slug}`} className="text-brand">{pillar.name}</Link></p>
-      <h1 className="mt-1 text-3xl font-extrabold">{t.name}</h1>
-      <p className="mt-3 max-w-2xl text-muted">{t.intro}</p>
+    <div className="py-6">
+      <div className={`relative overflow-hidden rounded-2xl bg-gradient-to-r ${PILLAR_TONE[pillar.slug].grad} p-8 text-white`}>
+        <p className="text-sm"><Link href={`/${pillar.slug}`} className="font-semibold text-white/90 hover:underline">{pillar.name}</Link></p>
+        <h1 className="headline mt-1 text-4xl font-bold">{t.name}</h1>
+        <p className="mt-3 max-w-2xl text-white/90">{t.intro}</p>
+        {(() => { const Icon = TOPIC_ICON[t.slug]; return Icon ? <Icon size={96} strokeWidth={1.2} className="absolute bottom-4 right-6 text-white/30" /> : null; })()}
+      </div>
       {t.explainerOnly && (
         <p className="mt-4 max-w-2xl rounded-lg bg-paper p-3 text-sm text-muted">
           We explain how these products work, their risks, tax and regulation. We do not recommend platforms, tokens or trades.

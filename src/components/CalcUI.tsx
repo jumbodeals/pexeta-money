@@ -18,11 +18,11 @@ export function NumberField({ label, value, onChange, min, max, step, suffix }: 
 
 export function Result({ rows }: { rows: [string, string, boolean?][] }) {
   return (
-    <div className="rounded-xl bg-paper p-5">
+    <div className="rounded-2xl bg-navy p-6 text-white shadow-lg">
       {rows.map(([k, v, big]) => (
-        <div key={k} className="flex items-baseline justify-between border-b border-line py-2 last:border-0">
-          <span className="text-sm text-muted">{k}</span>
-          <span className={big ? "text-2xl font-bold text-brand" : "font-semibold"}>{v}</span>
+        <div key={k} className="flex items-baseline justify-between border-b border-white/10 py-3 last:border-0">
+          <span className="text-sm text-slate-300">{k}</span>
+          <span className={big ? "text-3xl font-extrabold text-emerald-400" : "text-lg font-semibold"}>{v}</span>
         </div>
       ))}
     </div>

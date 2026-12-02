@@ -11,7 +11,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
           case "h2": return <h2 key={i}>{b.text}</h2>;
           case "h3": return <h3 key={i}>{b.text}</h3>;
           case "quote":
-            return <div key={i} className="my-5 rounded-lg border-l-4 border-brand bg-paper p-4"><Inline text={b.text} /></div>;
+            return <div key={i} className="my-6 rounded-xl border-l-4 border-accent bg-amber-50 p-5 text-[1.02rem]"><Inline text={b.text} /></div>;
           case "ul": return <ul key={i}>{b.items.map((t, j) => <li key={j}><Inline text={t} /></li>)}</ul>;
           case "ol": return <ol key={i}>{b.items.map((t, j) => <li key={j}><Inline text={t} /></li>)}</ol>;
           case "table":
@@ -25,15 +25,15 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
             );
           case "formula":
             return (
-              <div key={i} className="my-5 rounded-lg border border-line p-4">
-                <p className="font-mono text-base">{b.text}</p>
-                {b.note && <p className="mt-2 text-sm text-muted"><Inline text={b.note} /></p>}
+              <div key={i} className="my-6 rounded-xl bg-navy p-5 text-white">
+                <p className="font-mono text-base sm:text-lg">{b.text}</p>
+                {b.note && <p className="mt-2 text-sm text-slate-300"><Inline text={b.note} /></p>}
               </div>
             );
           case "calc":
             return (
-              <p key={i} className="my-5 rounded-lg bg-brand/10 p-4">
-                <Link href={`/calculators/${b.calc}`} className="font-semibold text-brand">{b.text} →</Link>
+              <p key={i} className="my-6">
+                <Link href={`/calculators/${b.calc}`} className="inline-block rounded-full bg-accent px-5 py-2.5 font-semibold text-navy no-underline hover:brightness-95" style={{ textDecoration: "none" }}>{b.text} →</Link>
               </p>
             );
           case "faq":

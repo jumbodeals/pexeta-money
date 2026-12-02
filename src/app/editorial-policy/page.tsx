@@ -6,8 +6,8 @@ export const metadata: Metadata = { title: "Editorial Policy", alternates: { can
 
 export default function EditorialPolicy() {
   return (
-    <div className="prose-money mx-auto max-w-3xl py-10">
-      <h1 className="text-3xl font-extrabold">Editorial policy</h1>
+    <div className="prose-money mx-auto my-6 max-w-3xl rounded-2xl bg-white p-8 shadow-sm ring-1 ring-line">
+      <h1 className="headline text-4xl font-bold">Editorial policy</h1>
       <h2>Sources first</h2>
       <p>We state only facts we can trace to a source: regulators and government departments (RBI, SEBI, IRDAI, the Income Tax Department, AMFI), the product provider's own documents, and established publications. Every article ends with a Sources section listing them.</p>
       <h2>Education, not advice</h2>

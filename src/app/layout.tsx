@@ -1,0 +1,25 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: { default: `${SITE_NAME}: ${SITE_TAGLINE}`, template: `%s | ${SITE_NAME}` },
+  description: "Plain-English guides to saving, loans, insurance, mutual funds, shares, gold and more in India, with free calculators. Education only, reviewed by our editor.",
+  alternates: { canonical: "/" },
+  openGraph: { siteName: SITE_NAME, type: "website", locale: "en_IN" },
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en-IN">
+      <body className="font-sans antialiased">
+        <Header />
+        <main className="mx-auto max-w-6xl px-4">{children}</main>
+        <Footer />
+      </body>
+    </html>
+  );
+}

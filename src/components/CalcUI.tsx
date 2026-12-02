@@ -1,0 +1,30 @@
+"use client";
+// Shared inputs and result rows for the calculators.
+export function NumberField({ label, value, onChange, min, max, step, suffix }: {
+  label: string; value: number; onChange: (n: number) => void; min: number; max: number; step: number; suffix?: string;
+}) {
+  return (
+    <label className="block">
+      <span className="flex justify-between text-sm font-medium">
+        <span>{label}</span>
+        <span className="text-muted">{suffix === "₹" ? "₹" + value.toLocaleString("en-IN") : `${value}${suffix ? " " + suffix : ""}`}</span>
+      </span>
+      <input type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} className="mt-2 w-full accent-[#0b6e4f]" />
+      <input type="number" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value) || 0)}
+        className="mt-1 w-full rounded border border-line px-2 py-1 text-sm" />
+    </label>
+  );
+}
+
+export function Result({ rows }: { rows: [string, string, boolean?][] }) {
+  return (
+    <div className="rounded-xl bg-paper p-5">
+      {rows.map(([k, v, big]) => (
+        <div key={k} className="flex items-baseline justify-between border-b border-line py-2 last:border-0">
+          <span className="text-sm text-muted">{k}</span>
+          <span className={big ? "text-2xl font-bold text-brand" : "font-semibold"}>{v}</span>
+        </div>
+      ))}
+    </div>
+  );
+}

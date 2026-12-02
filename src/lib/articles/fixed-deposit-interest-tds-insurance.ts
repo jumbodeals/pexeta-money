@@ -12,6 +12,12 @@ export const fixedDepositInterestTdsInsurance: Article = {
   datePublished: "2026-12-02",
   dateModified: "2026-12-02",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1565373679107-344d38dbf734",
+    alt: "Indian rupee banknotes and coins",
+    credit: "rupixen",
+    creditUrl: "https://unsplash.com/photos/KzUiI7ENbws",
+  },
   keywords: ["fixed deposit interest calculation", "fd tds limit 2026", "form 121 fd", "form 15g 15h replaced", "dicgc insurance 5 lakh", "fd interest taxable"],
   verifyNote:
     "Worked example computed with quarterly compounding (node, 2 Dec 2026). TDS: ₹50,000 / ₹1 lakh (senior citizens) per FY, Section 393(1) of Income-tax Act 2025 (earlier 194A), Form 121 replaces 15G/15H from 1 Apr 2026 (Section 393(6), Rule 211): AU Small Finance Bank FAQ, Ujjivan SFB. Rate of 10%: Ujjivan. DICGC ₹5 lakh per depositor per bank incl. interest, with the 4,95,000 + 4,000 example: RBI/DICGC FAQs.",

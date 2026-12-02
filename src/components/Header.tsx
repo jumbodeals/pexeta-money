@@ -4,13 +4,11 @@ import { PILLARS, TOPICS } from "@/lib/topics";
 import { PILLAR_TONE } from "@/lib/theme";
 
 export default function Header() {
-  const today = new Date().toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
   return (
     <header>
       {/* Utility bar */}
       <div className="bg-navy text-xs text-slate-300">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2">
-          <span>{today}</span>
+        <div className="mx-auto flex max-w-6xl items-center justify-center px-4 py-2 text-center">
           <span className="flex items-center gap-1.5"><ShieldCheck size={14} className="text-emerald-400" /> Education only · Every article sourced and editor-reviewed</span>
         </div>
       </div>

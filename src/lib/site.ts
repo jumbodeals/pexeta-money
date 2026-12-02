@@ -1,7 +1,7 @@
 // lib/site.ts: site-wide constants.
 export const SITE_URL = "https://pexeta.money";
 export const SITE_NAME = "Pexeta Money";
-export const SITE_TAGLINE = "Plain-English guides to every money decision in India";
+export const SITE_TAGLINE = "Understand money. Decide better.";
 
 export const EDITOR = {
   name: "Balasubramanian VA",

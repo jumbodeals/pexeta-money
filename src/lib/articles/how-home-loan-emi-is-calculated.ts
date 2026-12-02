@@ -12,6 +12,12 @@ export const howHomeLoanEmiIsCalculated: Article = {
   datePublished: "2026-12-02",
   dateModified: "2026-12-02",
   readMinutes: 7,
+  image: {
+    src: "https://images.unsplash.com/photo-1560518883-ce09059eeffa",
+    alt: "A model house with a set of keys on a table",
+    credit: "Tierra Mallorca",
+    creditUrl: "https://unsplash.com/photos/rgJ1J8SDEAY",
+  },
   keywords: ["home loan emi calculation", "emi formula", "how emi is calculated", "home loan interest", "floating rate emi increase", "home loan prepayment charges"],
   verifyNote:
     "Worked-example figures computed with the standard reducing-balance formula (node script, 2 Dec 2026). RBI facts: reset circular RBI/2023-24/55 of 18 Aug 2023 (updated 1 Oct 2025: lenders 'may, at its option' offer a switch to fixed rate); FAQs (circular covers EMI-based personal loans incl. housing); Pre-payment Charges Directions 2025 (RBI/2025-26/64, 2 Jul 2025) for loans sanctioned/renewed on or after 1 Jan 2026.",

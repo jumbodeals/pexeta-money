@@ -6,7 +6,7 @@ import { pillarBySlug, topicBySlug } from "@/lib/topics";
 import ArticleBody from "@/components/ArticleBody";
 import EditorBox from "@/components/EditorBox";
 import { DISCLAIMER_SHORT, EDITOR, SITE_NAME, SITE_URL } from "@/lib/site";
-import { TopicArt, TopicTag } from "@/components/ArticleCard";
+import { Cover, TopicArt, TopicTag } from "@/components/ArticleCard";
 import CalcList from "@/components/CalcList";
 import { PILLAR_TONE } from "@/lib/theme";
 import { Clock } from "lucide-react";
@@ -68,7 +68,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <h1 className="headline mt-2 text-3xl font-bold leading-tight sm:text-4xl">{a.title}</h1>
         <p className="mt-3 text-lg text-muted">{a.excerpt}</p>
         <p className="mt-3 flex items-center gap-1 text-sm text-muted"><Clock size={14} /> {a.readMinutes} min read</p>
-        <TopicArt topic={a.topic} className="mt-5 h-44" />
+        {a.image ? (
+          <figure className="mt-5">
+            <Cover a={a} className="h-56 sm:h-80" sizes="(min-width: 1024px) 720px, 100vw" priority />
+            <figcaption className="mt-1 text-right text-xs text-muted">
+              Photo: <a href={a.image.creditUrl} target="_blank" rel="noopener nofollow" className="underline">{a.image.credit} / Unsplash</a>
+            </figcaption>
+          </figure>
+        ) : (
+          <TopicArt topic={a.topic} className="mt-5 h-44" />
+        )}
         <EditorBox date={a.dateModified} />
         <ArticleBody blocks={a.body} />
         <p className="mt-8 rounded-lg bg-paper p-4 text-sm text-muted">{DISCLAIMER_SHORT}</p>
@@ -84,7 +93,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <div>
               <h2 className="border-b-2 border-navy pb-1 text-sm font-extrabold uppercase tracking-wider">More on {topic.name}</h2>
               <ul className="mt-2 divide-y divide-line">
-                {related.map((r) => <li key={r.slug} className="py-2"><Link href={`/learn/${r.slug}`} className="font-semibold hover:text-brand">{r.title}</Link></li>)}
+                {related.map((r) => <li key={r.slug} className="py-2"><Link href={`/learn/${r.slug}`} className="font-semibold hover:underline">{r.title}</Link></li>)}
               </ul>
             </div>
           )}

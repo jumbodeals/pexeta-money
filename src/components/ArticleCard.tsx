@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Article } from "@/lib/articles/types";
 import { topicBySlug } from "@/lib/topics";
 import { PILLAR_TONE, TOPIC_ICON } from "@/lib/theme";
@@ -25,15 +26,25 @@ export function TopicArt({ topic, className = "h-40" }: { topic: string; classNa
   );
 }
 
+/** Article cover: the photo when the article has one, otherwise the coloured topic banner. */
+export function Cover({ a, className = "h-40", sizes = "(min-width: 1024px) 33vw, 100vw", priority = false }: { a: Article; className?: string; sizes?: string; priority?: boolean }) {
+  if (!a.image) return <TopicArt topic={a.topic} className={className} />;
+  return (
+    <div className={`relative overflow-hidden rounded-lg bg-slate-200 ${className}`}>
+      <Image src={a.image.src} alt={a.image.alt} fill sizes={sizes} priority={priority} className="object-cover transition duration-300 group-hover:scale-[1.03]" />
+    </div>
+  );
+}
+
 export default function ArticleCard({ a }: { a: Article }) {
   const t = topicBySlug(a.topic);
   const tone = PILLAR_TONE[t?.pillar ?? "everyday-money"];
   return (
     <Link href={`/learn/${a.slug}`} className={`group block overflow-hidden rounded-xl border-t-4 ${tone.border} bg-white shadow-sm transition hover:shadow-md`}>
-      <TopicArt topic={a.topic} className="h-28 rounded-none" />
+      <Cover a={a} className="h-36 rounded-none" />
       <div className="p-4">
         <TopicTag topic={a.topic} />
-        <h3 className="headline mt-2 text-lg font-bold leading-snug group-hover:text-brand">{a.title}</h3>
+        <h3 className="headline mt-2 text-lg font-bold leading-snug group-hover:underline decoration-2 underline-offset-4">{a.title}</h3>
         <p className="mt-2 line-clamp-3 text-sm text-muted">{a.excerpt}</p>
         <p className="mt-3 flex items-center gap-1 text-xs text-muted"><Clock size={12} /> {a.readMinutes} min read</p>
       </div>

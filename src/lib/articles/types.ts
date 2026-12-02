@@ -22,6 +22,8 @@ export type Article = {
   datePublished: string;    // YYYY-MM-DD
   dateModified: string;
   readMinutes: number;
+  /** Cover photo (free-licence stock, e.g. Unsplash). Credit is shown under the photo on the article page. */
+  image?: { src: string; alt: string; credit: string; creditUrl: string };
   keywords: string[];
   body: Block[];
   verifyNote?: string;      // internal only, never rendered

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { DISCLAIMER_SHORT, SITE_NAME } from "@/lib/site";
+import { DISCLAIMER_SHORT, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 import { PILLARS, topicsInPillar } from "@/lib/topics";
 import { CALCULATORS } from "@/lib/calculators";
 
@@ -9,7 +9,8 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-5">
         <div className="md:col-span-1">
           <p className="text-xl font-black text-white">pexeta<span className="text-emerald-400">.money</span></p>
-          <p className="mt-2 text-slate-400">Plain-English guides to money decisions in India.</p>
+          <p className="mt-2 font-semibold text-slate-200">{SITE_TAGLINE}</p>
+          <p className="mt-1 text-slate-400">Sourced guides to saving, borrowing and investing in India.</p>
         </div>
         {PILLARS.map((p) => (
           <div key={p.slug}>

@@ -2,10 +2,14 @@
 import type { Article } from "./types";
 import { howHomeLoanEmiIsCalculated } from "./how-home-loan-emi-is-calculated";
 import { fixedDepositInterestTdsInsurance } from "./fixed-deposit-interest-tds-insurance";
+import { whatIsSipHowItWorks } from "./what-is-sip-how-it-works";
+import { termInsuranceExplained } from "./term-insurance-explained";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
+  whatIsSipHowItWorks,
+  termInsuranceExplained,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

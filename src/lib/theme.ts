@@ -1,7 +1,7 @@
 // lib/theme.ts: colours and icons per pillar and topic (static class strings so Tailwind keeps them).
 import {
   Banknote, Bitcoin, ChartCandlestick, ChartColumn, ChartLine, Coins, Gem, Globe, HandCoins, House,
-  Landmark, PiggyBank, Rocket, ShieldCheck, Users, Wallet, Calculator, Percent, type LucideIcon,
+  Landmark, PiggyBank, Rocket, ShieldCheck, Users, Wallet, Calculator, Percent, Receipt, Sprout, Repeat, Armchair, TrendingUp, KeyRound, Award, type LucideIcon,
 } from "lucide-react";
 
 export type Tone = { text: string; bg: string; soft: string; border: string; bar: string; grad: string };
@@ -36,6 +36,14 @@ export const CALC_ICON: Record<string, LucideIcon> = {
   "sip-calculator": ChartColumn,
   "fd-calculator": PiggyBank,
   "home-loan-eligibility-calculator": Calculator,
+  "income-tax-calculator": Receipt,
+  "ppf-calculator": Sprout,
+  "rd-calculator": Repeat,
+  "retirement-calculator": Armchair,
+  "capital-gains-calculator": TrendingUp,
+  "hra-calculator": KeyRound,
+  "gratuity-calculator": Award,
+  "gst-calculator": Percent,
 };
 
 export const CALC_TONE: Record<string, string> = {
@@ -43,6 +51,14 @@ export const CALC_TONE: Record<string, string> = {
   "sip-calculator": "from-blue-700 to-indigo-500",
   "fd-calculator": "from-fuchsia-600 to-pink-500",
   "home-loan-eligibility-calculator": "from-amber-500 to-orange-500",
+  "income-tax-calculator": "from-rose-600 to-red-500",
+  "ppf-calculator": "from-green-600 to-lime-500",
+  "rd-calculator": "from-cyan-600 to-sky-500",
+  "retirement-calculator": "from-violet-600 to-purple-500",
+  "capital-gains-calculator": "from-indigo-700 to-blue-500",
+  "hra-calculator": "from-teal-600 to-emerald-500",
+  "gratuity-calculator": "from-orange-600 to-amber-500",
+  "gst-calculator": "from-slate-700 to-slate-500",
 };
 
 export { Banknote, Percent };

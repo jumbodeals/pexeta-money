@@ -48,7 +48,7 @@ export default function Home() {
 
         <aside className="lg:col-span-3">
           <h2 className="border-b-2 border-navy pb-1 text-sm font-extrabold uppercase tracking-wider">Calculators</h2>
-          <div className="mt-3"><CalcList compact /></div>
+          <div className="mt-3"><CalcList compact limit={6} /></div>
         </aside>
       </section>
 

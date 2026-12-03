@@ -5,7 +5,7 @@ import { CALC_ICON, CALC_TONE } from "@/lib/theme";
 
 export const metadata: Metadata = {
   title: "Free Money Calculators",
-  description: "Free EMI, SIP, FD and home loan eligibility calculators for India.",
+  description: "Free calculators for India: income tax (new vs old regime), EMI, SIP, FD, PPF, RD, retirement, capital gains, HRA, gratuity, GST and home loan eligibility.",
   alternates: { canonical: "/calculators" },
 };
 

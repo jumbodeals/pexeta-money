@@ -28,3 +28,21 @@ export function Result({ rows }: { rows: [string, string, boolean?][] }) {
     </div>
   );
 }
+
+export function Choice<T extends string>({ label, value, options, onChange }: {
+  label: string; value: T; options: { value: T; label: string }[]; onChange: (v: T) => void;
+}) {
+  return (
+    <div>
+      <span className="text-sm font-medium">{label}</span>
+      <div className="mt-2 flex flex-wrap gap-2">
+        {options.map((o) => (
+          <button key={o.value} type="button" onClick={() => onChange(o.value)}
+            className={`rounded-full border px-3 py-1.5 text-sm ${value === o.value ? "border-brand bg-brand text-white" : "border-line bg-white hover:border-brand"}`}>
+            {o.label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}

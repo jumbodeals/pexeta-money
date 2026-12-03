@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CALCULATORS } from "@/lib/calculators";
 import { EligibilityCalc, EmiCalc, FdCalc, SipCalc } from "@/components/calculators";
+import { CapitalGainsCalc, GratuityCalc, GstCalc, HraCalc, IncomeTaxCalc, PpfCalc, RdCalc, RetirementCalc } from "@/components/calculators2";
 import { CALC_ICON, CALC_TONE } from "@/lib/theme";
 
-const NOTES: Record<string, { how: string[]; c: React.ReactNode }> = {
+type Src = { title: string; url: string };
+const NOTES: Record<string, { how: string[]; c: React.ReactNode; sources?: Src[]; checked?: string }> = {
   "emi-calculator": {
     c: <EmiCalc />,
     how: [
@@ -64,6 +66,16 @@ export default async function CalcPage({ params }: { params: Promise<{ calc: str
         <h2>How this is calculated</h2>
         {n.how.map((t, i) => <p key={i}>{t}</p>)}
       </section>
+      {n.sources && (
+        <section className="mt-6 max-w-3xl rounded-lg border-2 border-accent/60 bg-accent/5 p-5 text-sm">
+          <h2 className="font-bold">Sources</h2>
+          <ol className="mt-2 list-decimal space-y-1 pl-5">
+            {n.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="underline">{x.title}</a></li>)}
+          </ol>
+          {n.checked && <p className="mt-3 text-muted">Rules checked {n.checked}. Tax rules change; confirm with the Income Tax Department or a tax professional before you file.</p>}
+        </section>
+      )}
+      <p className="mt-6 max-w-3xl text-xs text-muted">This calculator gives an estimate for education only. It is not tax, legal or investment advice.</p>
     </div>
   );
 }

@@ -9,6 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const u = (p: string, d?: string) => ({ url: `${SITE_URL}${p}`, lastModified: d ? new Date(d) : undefined });
   return [
     u("/"),
+    u("/glossary"),
+    u("/author/balasubramanian-va"),
     ...PILLARS.map((p) => u(`/${p.slug}`)),
     ...TOPICS.filter((t) => articlesInTopic(t.slug).length > 0 || altFactsFor(t.slug)).map((t) => u(`/topics/${t.slug}`)),
     ...ARTICLES.map((a) => u(`/learn/${a.slug}`, a.dateModified)),

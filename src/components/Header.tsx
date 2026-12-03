@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpen, Calculator, ShieldCheck } from "lucide-react";
+import { BookOpen, Calculator, Search, ShieldCheck } from "lucide-react";
 import { PILLARS, TOPICS } from "@/lib/topics";
 import { PILLAR_TONE } from "@/lib/theme";
 
@@ -18,11 +18,12 @@ export default function Header() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-5">
           <Link href="/" className="flex items-center gap-2">
             <span className="grid h-10 w-10 place-items-center rounded-lg bg-gradient-to-br from-emerald-600 to-teal-500 text-xl font-black text-white">₹</span>
-            <span className="text-3xl font-black tracking-tight text-navy">pexeta<span className="text-brand">.money</span></span>
+            <span className="text-2xl font-black tracking-tight text-navy sm:text-3xl">pexeta<span className="text-brand">.money</span></span>
           </Link>
-          <div className="flex gap-2 text-sm">
+          <div className="flex items-center gap-2 text-sm">
+            <Link href="/search" aria-label="Search" className="grid h-10 w-10 place-items-center rounded-full border border-line text-muted hover:border-brand hover:text-brand"><Search size={18} /></Link>
             <Link href="/calculators" className="flex items-center gap-1.5 rounded-full bg-accent px-4 py-2 font-semibold text-navy hover:brightness-95">
-              <Calculator size={16} /> Free calculators
+              <Calculator size={16} /> <span className="hidden sm:inline">Free calculators</span><span className="sm:hidden">Calculators</span>
             </Link>
             <Link href="/editorial-policy" className="hidden items-center gap-1.5 rounded-full border border-line px-4 py-2 font-medium text-muted hover:text-brand sm:flex">
               <BookOpen size={16} /> How we write
@@ -33,12 +34,13 @@ export default function Header() {
 
       {/* Main nav */}
       <nav className="bg-brand-dark">
-        <div className="mx-auto flex max-w-6xl flex-wrap gap-x-1 px-2 text-sm font-semibold text-white">
+        <div className="mx-auto flex max-w-6xl gap-x-1 overflow-x-auto whitespace-nowrap px-2 text-sm font-semibold text-white">
           <Link href="/" className="px-3 py-3 hover:bg-white/10">Home</Link>
           {PILLARS.map((p) => (
             <Link key={p.slug} href={`/${p.slug}`} className="px-3 py-3 hover:bg-white/10">{p.name}</Link>
           ))}
           <Link href="/calculators" className="px-3 py-3 hover:bg-white/10">Calculators</Link>
+          <Link href="/glossary" className="px-3 py-3 hover:bg-white/10">Glossary</Link>
           <Link href="/about" className="px-3 py-3 hover:bg-white/10">About</Link>
         </div>
       </nav>

@@ -8,7 +8,16 @@ export const EDITOR = {
   role: "Editor",
   credentials: "MBA (Finance), IIT Madras · B.E., College of Engineering Guindy",
   bio: "Founder & Director of Pexeta Analytics Solutions since 2012. Reviews every article on Pexeta Money for accuracy and clarity.",
+  slug: "balasubramanian-va",
+  initials: "BV",
+  education: [
+    { what: "MBA (Finance)", where: "Indian Institute of Technology Madras" },
+    { what: "B.E., Electronics & Communication", where: "College of Engineering Guindy, Anna University" },
+  ],
+  roles: ["Founder & Director, Pexeta Analytics Solutions (since December 2012)", "Editor, Pexeta Money"],
+  sameAs: [] as string[], // add LinkedIn or other profile URLs here
 };
+export const AUTHOR_URL = `/author/${"balasubramanian-va"}`;
 
 export const CONTACT_EMAIL = "hello@pexeta.money";
 

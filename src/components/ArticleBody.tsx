@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Block } from "@/lib/articles/types";
 import Inline from "./Inline";
+import { slugify } from "@/lib/slugify";
 
 export default function ArticleBody({ blocks }: { blocks: Block[] }) {
   return (
@@ -8,7 +9,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
       {blocks.map((b, i) => {
         switch (b.kind) {
           case "p": return <p key={i}><Inline text={b.text} /></p>;
-          case "h2": return <h2 key={i}>{b.text}</h2>;
+          case "h2": return <h2 key={i} id={slugify(b.text)} className="scroll-mt-6">{b.text}</h2>;
           case "h3": return <h3 key={i}>{b.text}</h3>;
           case "quote":
             return <div key={i} className="my-6 rounded-xl border-l-4 border-accent bg-amber-50 p-5 text-[1.02rem]"><Inline text={b.text} /></div>;
@@ -39,7 +40,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
           case "faq":
             return (
               <div key={i}>
-                <h2>Frequently asked questions</h2>
+                <h2 id="faq" className="scroll-mt-6">Frequently asked questions</h2>
                 {b.items.map((f, j) => (
                   <div key={j} className="mt-4">
                     <h3>{f.q}</h3>
@@ -51,7 +52,7 @@ export default function ArticleBody({ blocks }: { blocks: Block[] }) {
           case "sources":
             return (
               <section key={i} className="mt-10 rounded-lg border-2 border-accent/60 bg-accent/5 p-5">
-                <h2 style={{ marginTop: 0 }}>Sources</h2>
+                <h2 id="sources" className="scroll-mt-6" style={{ marginTop: 0 }}>Sources</h2>
                 <ol>
                   {b.items.map((s, j) => (
                     <li key={j}>

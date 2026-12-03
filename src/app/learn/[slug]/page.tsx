@@ -5,7 +5,12 @@ import { ARTICLES, articleBySlug, articlesInTopic } from "@/lib/articles";
 import { pillarBySlug, topicBySlug } from "@/lib/topics";
 import ArticleBody from "@/components/ArticleBody";
 import EditorBox from "@/components/EditorBox";
-import { DISCLAIMER_SHORT, EDITOR, SITE_NAME, SITE_URL } from "@/lib/site";
+import { AUTHOR_URL, DISCLAIMER_SHORT, EDITOR, SITE_NAME, SITE_URL } from "@/lib/site";
+import Toc from "@/components/Toc";
+import Share from "@/components/Share";
+import ArticleCard from "@/components/ArticleCard";
+import { topicsInPillar } from "@/lib/topics";
+import { latestArticles } from "@/lib/articles";
 import { Cover, TopicArt, TopicTag } from "@/components/ArticleCard";
 import CalcList from "@/components/CalcList";
 import { PILLAR_TONE } from "@/lib/theme";
@@ -33,6 +38,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const topic = topicBySlug(a.topic)!;
   const pillar = pillarBySlug(topic.pillar)!;
   const related = articlesInTopic(a.topic).filter((x) => x.slug !== a.slug).slice(0, 3);
+  // Read next: same topic first, then same pillar, then the latest guides.
+  const pillarTopics = topicsInPillar(pillar.slug).map((t) => t.slug);
+  const readNext = [
+    ...related,
+    ...ARTICLES.filter((x) => x.slug !== a.slug && x.topic !== a.topic && pillarTopics.includes(x.topic)),
+    ...latestArticles(20).filter((x) => x.slug !== a.slug && !pillarTopics.includes(x.topic)),
+  ].filter((x, i, arr) => arr.findIndex((y) => y.slug === x.slug) === i).slice(0, 3);
+  const url = `${SITE_URL}/learn/${a.slug}`;
   const faq = a.body.find((b) => b.kind === "faq");
   const jsonLd = [
     {
@@ -42,7 +55,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       description: a.metaDescription,
       datePublished: a.datePublished,
       dateModified: a.dateModified,
-      author: { "@type": "Person", name: EDITOR.name },
+      author: { "@type": "Person", name: EDITOR.name, url: `${SITE_URL}${AUTHOR_URL}` },
       publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
       mainEntityOfPage: `${SITE_URL}/learn/${a.slug}`,
     },
@@ -79,8 +92,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <TopicArt topic={a.topic} className="mt-5 h-44" />
         )}
         <EditorBox date={a.dateModified} />
+        <Share url={url} title={a.title} />
+        <Toc blocks={a.body} />
         <ArticleBody blocks={a.body} />
+        <div className="mt-8 border-t border-line pt-5"><Share url={url} title={a.title} /></div>
         <p className="mt-8 rounded-lg bg-paper p-4 text-sm text-muted">{DISCLAIMER_SHORT}</p>
+        {readNext.length > 0 && (
+          <section className="mt-10">
+            <h2 className="border-b-2 border-navy pb-1 text-sm font-extrabold uppercase tracking-wider">Read next</h2>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{readNext.map((r) => <ArticleCard key={r.slug} a={r} />)}</div>
+          </section>
+        )}
       </article>
 
       <aside className="space-y-6 lg:col-span-4">

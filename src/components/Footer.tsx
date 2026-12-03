@@ -33,6 +33,8 @@ export default function Footer() {
           <nav className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-slate-300">
             <Link href="/about">About</Link>
             <Link href="/editorial-policy">Editorial policy</Link>
+            <Link href="/author/balasubramanian-va">Our editor</Link>
+            <Link href="/glossary">Glossary</Link>
             <Link href="/contact">Contact</Link>
             <Link href="/disclaimer">Disclaimer</Link>
             <Link href="/privacy">Privacy</Link>

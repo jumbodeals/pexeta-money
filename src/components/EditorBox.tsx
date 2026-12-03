@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { EDITOR } from "@/lib/site";
+import { AUTHOR_URL, EDITOR } from "@/lib/site";
 
 export default function EditorBox({ date }: { date: string }) {
   return (
@@ -7,7 +7,7 @@ export default function EditorBox({ date }: { date: string }) {
       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-navy font-bold text-white">BV</span>
       <div>
       <p>
-        By <strong>{EDITOR.name}</strong> · {EDITOR.credentials}
+        By <Link href={AUTHOR_URL} className="font-bold underline-offset-2 hover:underline">{EDITOR.name}</Link> · {EDITOR.credentials}
       </p>
       <p className="mt-1 text-muted">
         Last updated {new Date(date + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })} ·{" "}

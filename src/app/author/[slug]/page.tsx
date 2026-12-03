@@ -36,7 +36,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
           <h1 className="headline mt-1 text-4xl font-bold">{EDITOR.name}</h1>
           <p className="mt-2 text-muted">{EDITOR.credentials}</p>
           {EDITOR.sameAs.length > 0 && (
-            <p className="mt-2 flex gap-3 text-sm">{EDITOR.sameAs.map((u) => <a key={u} href={u} target="_blank" rel="noopener noreferrer me" className="font-semibold text-brand underline">{new URL(u).hostname.replace("www.", "")}</a>)}</p>
+            <p className="mt-2 flex gap-3 text-sm">{EDITOR.sameAs.map((u) => <a key={u} href={u} target="_blank" rel="noopener noreferrer me" className="font-semibold text-brand underline">{u.includes("linkedin.com") ? "LinkedIn profile" : new URL(u).hostname.replace("www.", "")}</a>)}</p>
           )}
         </div>
       </div>

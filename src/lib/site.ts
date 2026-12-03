@@ -15,7 +15,7 @@ export const EDITOR = {
     { what: "B.E., Electronics & Communication", where: "College of Engineering Guindy, Anna University" },
   ],
   roles: ["Founder & Director, Pexeta Analytics Solutions (since December 2012)", "Editor, Pexeta Money"],
-  sameAs: [] as string[], // add LinkedIn or other profile URLs here
+  sameAs: ["https://www.linkedin.com/in/balasubramanian-va/"] as string[],
 };
 export const AUTHOR_URL = `/author/${"balasubramanian-va"}`;
 

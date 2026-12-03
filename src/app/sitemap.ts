@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { PILLARS, TOPICS } from "@/lib/topics";
+import { altFactsFor } from "@/lib/alternatives";
 import { ARTICLES, articlesInTopic } from "@/lib/articles";
 import { CALCULATORS } from "@/lib/calculators";
 
@@ -9,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     u("/"),
     ...PILLARS.map((p) => u(`/${p.slug}`)),
-    ...TOPICS.filter((t) => articlesInTopic(t.slug).length > 0).map((t) => u(`/topics/${t.slug}`)),
+    ...TOPICS.filter((t) => articlesInTopic(t.slug).length > 0 || altFactsFor(t.slug)).map((t) => u(`/topics/${t.slug}`)),
     ...ARTICLES.map((a) => u(`/learn/${a.slug}`, a.dateModified)),
     u("/calculators"),
     ...CALCULATORS.map((c) => u(`/calculators/${c.slug}`)),

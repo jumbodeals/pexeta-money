@@ -5,6 +5,8 @@ import { TOPICS, pillarBySlug, topicBySlug } from "@/lib/topics";
 import { articlesInTopic } from "@/lib/articles";
 import ArticleCard from "@/components/ArticleCard";
 import { PILLAR_TONE, TOPIC_ICON } from "@/lib/theme";
+import { altFactsFor } from "@/lib/alternatives";
+import { AltFactsPanel } from "@/components/AltFacts";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -14,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ topic: string }> }): Promise<Metadata> {
   const t = topicBySlug((await params).topic);
   if (!t) return {};
-  const hasArticles = articlesInTopic(t.slug).length > 0;
+  const hasArticles = articlesInTopic(t.slug).length > 0 || !!altFactsFor(t.slug);
   return {
     title: `${t.name}: Guides`,
     description: t.intro,
@@ -41,10 +43,11 @@ export default async function TopicPage({ params }: { params: Promise<{ topic: s
           We explain how these products work, their risks, tax and regulation. We do not recommend platforms, tokens or trades.
         </p>
       )}
+      {(() => { const f = altFactsFor(t.slug); return f ? <AltFactsPanel f={f} /> : null; })()}
       {list.length ? (
         <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">{list.map((a) => <ArticleCard key={a.slug} a={a} />)}</div>
       ) : (
-        <p className="mt-8 text-muted">Guides for this topic are being written.</p>
+        <p className="mt-8 text-muted">In-depth guides for this topic are being written.</p>
       )}
     </div>
   );

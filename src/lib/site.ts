@@ -10,6 +10,7 @@ export const EDITOR = {
   bio: "Founder & Director of Pexeta Analytics Solutions since 2012. Reviews every article on Pexeta Money for accuracy and clarity.",
   slug: "balasubramanian-va",
   initials: "BV",
+  photo: "/images/balasubramanian-va.jpg",
   education: [
     { what: "MBA (Finance)", where: "Indian Institute of Technology Madras" },
     { what: "B.E., Electronics & Communication", where: "College of Engineering Guindy, Anna University" },

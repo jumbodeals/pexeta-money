@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { BadgeCheck, GraduationCap, Briefcase } from "lucide-react";
 import { ARTICLES } from "@/lib/articles";
@@ -21,7 +22,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
   if ((await params).slug !== EDITOR.slug) notFound();
   const list = [...ARTICLES].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
   const jsonLd = {
-    "@context": "https://schema.org", "@type": "Person", name: EDITOR.name, url: `${SITE_URL}${AUTHOR_URL}`, jobTitle: "Editor",
+    "@context": "https://schema.org", "@type": "Person", name: EDITOR.name, image: `${SITE_URL}${EDITOR.photo}`, url: `${SITE_URL}${AUTHOR_URL}`, jobTitle: "Editor",
     worksFor: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
     alumniOf: EDITOR.education.map((e) => ({ "@type": "CollegeOrUniversity", name: e.where })),
     ...(EDITOR.sameAs.length ? { sameAs: EDITOR.sameAs } : {}),
@@ -30,7 +31,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
     <div className="py-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="flex flex-col gap-6 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line sm:flex-row sm:items-center sm:p-8">
-        <span className="grid h-28 w-28 shrink-0 place-items-center rounded-full bg-gradient-to-br from-navy to-brand text-4xl font-black text-white">{EDITOR.initials}</span>
+        <Image src={EDITOR.photo} alt={EDITOR.name} width={144} height={144} priority className="h-32 w-32 shrink-0 rounded-full object-cover ring-4 ring-emerald-100 sm:h-36 sm:w-36" />
         <div>
           <p className="text-sm font-semibold uppercase tracking-wider text-brand">Editor</p>
           <h1 className="headline mt-1 text-4xl font-bold">{EDITOR.name}</h1>

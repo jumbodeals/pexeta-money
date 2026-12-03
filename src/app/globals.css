@@ -27,3 +27,7 @@ body { color: var(--color-ink); background: var(--color-paper); }
 .prose-money th { background: var(--color-navy); color: #fff; font-weight: 600; }
 .prose-money tbody tr:nth-child(even) td { background: #f8fafc; }
 .headline { font-family: var(--font-serif); }
+
+/* Grid and flex children may shrink below their content's width, so wide tables scroll inside their box instead of stretching the page on phones. */
+.grid > * { min-width: 0; }
+.prose-money { overflow-wrap: anywhere; }

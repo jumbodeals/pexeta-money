@@ -15,15 +15,15 @@ export default function Header() {
 
       {/* Masthead */}
       <div className="bg-white">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-5">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4 sm:py-5">
           <Link href="/" className="flex items-center gap-2">
-            <span className="grid h-10 w-10 place-items-center rounded-lg bg-gradient-to-br from-emerald-600 to-teal-500 text-xl font-black text-white">₹</span>
-            <span className="text-2xl font-black tracking-tight text-navy sm:text-3xl">pexeta<span className="text-brand">.money</span></span>
+            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg sm:h-10 sm:w-10 bg-gradient-to-br from-emerald-600 to-teal-500 text-xl font-black text-white">₹</span>
+            <span className="text-xl font-black tracking-tight text-navy sm:text-3xl">pexeta<span className="text-brand">.money</span></span>
           </Link>
           <div className="flex items-center gap-2 text-sm">
             <Link href="/search" aria-label="Search" className="grid h-10 w-10 place-items-center rounded-full border border-line text-muted hover:border-brand hover:text-brand"><Search size={18} /></Link>
-            <Link href="/calculators" className="flex items-center gap-1.5 rounded-full bg-accent px-4 py-2 font-semibold text-navy hover:brightness-95">
-              <Calculator size={16} /> <span className="hidden sm:inline">Free calculators</span><span className="sm:hidden">Calculators</span>
+            <Link href="/calculators" aria-label="Free calculators" className="flex items-center gap-1.5 rounded-full bg-accent px-3 py-2 sm:px-4 font-semibold text-navy hover:brightness-95">
+              <Calculator size={16} /> <span className="hidden sm:inline">Free calculators</span>
             </Link>
             <Link href="/editorial-policy" className="hidden items-center gap-1.5 rounded-full border border-line px-4 py-2 font-medium text-muted hover:text-brand sm:flex">
               <BookOpen size={16} /> How we write

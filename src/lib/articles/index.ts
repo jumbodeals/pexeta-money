@@ -4,12 +4,16 @@ import { howHomeLoanEmiIsCalculated } from "./how-home-loan-emi-is-calculated";
 import { fixedDepositInterestTdsInsurance } from "./fixed-deposit-interest-tds-insurance";
 import { whatIsSipHowItWorks } from "./what-is-sip-how-it-works";
 import { termInsuranceExplained } from "./term-insurance-explained";
+import { directVsRegularMutualFundPlans } from "./direct-vs-regular-mutual-fund-plans";
+import { cibilScoreExplained } from "./cibil-score-explained";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
   whatIsSipHowItWorks,
   termInsuranceExplained,
+  directVsRegularMutualFundPlans,
+  cibilScoreExplained,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

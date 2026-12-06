@@ -8,6 +8,8 @@ import { directVsRegularMutualFundPlans } from "./direct-vs-regular-mutual-fund-
 import { cibilScoreExplained } from "./cibil-score-explained";
 import { healthInsuranceBasics } from "./health-insurance-basics";
 import { dematAccountExplained } from "./demat-account-explained";
+import { ppfExplained } from "./ppf-explained";
+import { goldEtfVsSgbVsPhysicalGold } from "./gold-etf-vs-sgb-vs-physical-gold";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -18,6 +20,8 @@ export const ARTICLES: Article[] = [
   cibilScoreExplained,
   healthInsuranceBasics,
   dematAccountExplained,
+  ppfExplained,
+  goldEtfVsSgbVsPhysicalGold,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

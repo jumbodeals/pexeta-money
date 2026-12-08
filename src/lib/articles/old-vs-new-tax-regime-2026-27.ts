@@ -12,6 +12,12 @@ export const oldVsNewTaxRegime202627: Article = {
   datePublished: "2026-12-07",
   dateModified: "2026-12-07",
   readMinutes: 7,
+  image: {
+    src: "https://images.unsplash.com/photo-1772588627354-ca3617853217",
+    alt: "Tax forms with a calculator and pen on a desk",
+    credit: "Kelly Sikkema",
+    creditUrl: "https://unsplash.com/photos/S0II1AQa9GI",
+  },
   keywords: ["old vs new tax regime 2026-27", "new tax regime slabs fy 2026-27", "which tax regime is better", "87a rebate 12 lakh", "switch tax regime every year"],
   verifyNote:
     "Budget 2026 (1 Feb 2026) did not change slabs for FY 2026-27: Tata Capital, ClearTax, Business Today (1 Apr 2026). New regime slabs 0-4L nil, 4-8L 5%, 8-12L 10%, 12-16L 15%, 16-20L 20%, 20-24L 25%, >24L 30%; SD 75,000; rebate up to Rs 60,000 => zero tax up to Rs 12L taxable: Bajaj Finserv, ClearTax. Old regime 2.5L/5L/10L, 5/20/30%; SD 50,000; rebate up to 5L (Rs 12,500); seniors 3L, super seniors 5L basic limit: ClearTax. Most Chapter VI-A deductions not available in new regime: ClearTax. Switching: non-business can switch any year in ITR; business income: Form 10-IEA, switch back only once: incometaxindia.gov.in Form 10-IEA page, Business Standard. Worked examples and break-even deductions computed by us (resident individual under 60, salary only, 4% cess, no surcharge, no marginal relief cases): new taxable = gross - 75,000; old taxable = gross - 50,000 - deductions. Results: 10L: new 0; old 70,200 (1.75L ded) / 28,600 (3.75L); BE 4.5L. 15L: 97,500; 2,02,800 / 1,40,400; BE 5.44L. 20L: 1,92,400; 3,58,800 / 2,96,400; BE 7.09L. 25L: 3,19,800; 5,14,800 / 4,52,400; BE 8.0L. Section numbers of the Income-tax Act 2025 not used; deductions described by their familiar names.",

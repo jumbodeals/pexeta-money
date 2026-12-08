@@ -12,6 +12,12 @@ export const directVsRegularMutualFundPlans: Article = {
   datePublished: "2026-12-04",
   dateModified: "2026-12-04",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1772588627327-1eeddcf73c11",
+    alt: "A person reviewing documents with a calculator and laptop",
+    credit: "Kelly Sikkema",
+    creditUrl: "https://unsplash.com/photos/0oZpRxG5Hkk",
+  },
   keywords: ["direct vs regular mutual fund", "direct plan vs regular plan", "mutual fund expense ratio", "switch regular to direct", "direct plan default sebi", "base expense ratio"],
   verifyNote:
     "Direct plans: SEBI circular CIR/IMD/DF/21/2012 dated 13 Sep 2012, para D effective 1 Jan 2013 — separate plan, lower expense ratio excluding distribution expenses and commission, no commission paid, separate NAV (NISM copy of SEBI circular). Same scheme, same managers and portfolio: Groww. TER = BER + brokerage + regulatory and statutory levies from 1 Apr 2026, BER limits cut: Business Standard (Dec 2025), Business Today, Upstox. Direct plan default on AMC digital platforms from 1 Nov 2026, regular plan buyers told of higher expense ratio, announced by SEBI chairman 28 Oct 2026: Business Today, Moneylife, 5paisa. Existing regular holdings/SIPs not converted; switching = redemption, capital gains and exit load: DSIJ, Univest. 70% of retail and HNI assets in regular plans: The Ken (Nov 2026). Illustration computed: Rs 10 lakh, 12% assumed gross, 0.7% vs 1.7% costs, annual compounding, Python 4 Dec 2026.",

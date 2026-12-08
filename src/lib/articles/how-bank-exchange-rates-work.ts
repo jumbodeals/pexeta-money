@@ -12,6 +12,12 @@ export const howBankExchangeRatesWork: Article = {
   datePublished: "2026-12-08",
   dateModified: "2026-12-08",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1623106405790-0ed93dd15bab",
+    alt: "Euro and US dollar banknotes",
+    credit: "Ibrahim Boran",
+    creditUrl: "https://unsplash.com/photos/bnW9O5ZOys4",
+  },
   keywords: ["bank exchange rate", "tt buying rate", "tt selling rate", "forex card rate", "gst on currency conversion", "tcs on foreign remittance 2026"],
   verifyNote:
     "Reference rate: computed by FBIL around 13:30 IST each Mumbai business day, published by RBI, mid-rate with no buy/sell side (AllRatesToday, Oct 2026); RBI reference rate history and cross-rate method (IES Arthapedia). TT/bill/CN/travel card columns and buy<sell: SBI card rate PDF (26 Apr 2024, used only for column names, not numbers), ICICI card rate page (Oct 2026). Card rates revised through the day: KVB card-rate PDF (reviewed at 13:00 or more often). TT buying = interbank minus margin: Xflow. Card rates apply up to a threshold (Bharat Co-op: USD 2,000): only stated as 'some banks'. GST: Rule 32(2) CGST Rules via CBIC flier and Axis Bank GST note (slabs, min Rs 250 value = Rs 45 GST at 18%; Rs 1,95,000 example = Rs 265.50). TCS from 1 Apr 2026: education/medical 2% above Rs 10 lakh, tour packages 2% from first rupee, other LRS 20% above Rs 10 lakh, education loan nil (RBL Bank, IndusInd, BookMyForex). Credit card spends abroad outside LRS per Upstox (2026) — stated with attribution. No live rates quoted.",

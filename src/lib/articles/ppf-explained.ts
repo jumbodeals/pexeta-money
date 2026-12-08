@@ -12,6 +12,12 @@ export const ppfExplained: Article = {
   datePublished: "2026-12-06",
   dateModified: "2026-12-06",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1777805866020-e56953302a08",
+    alt: "Hands putting coins into a yellow piggy bank",
+    credit: "Sasun Bughdaryan",
+    creditUrl: "https://unsplash.com/photos/z3TnzxotdPc",
+  },
   keywords: ["ppf explained", "ppf interest rate", "ppf withdrawal rules", "loan against ppf", "ppf premature closure", "ppf extension 5 years"],
   verifyNote:
     "Rate 7.1% for Oct-Dec 2026 (Q3 FY27), unchanged; last revised April 2020 from 7.9%: Business Today 30 Sep 2026, Outlook Money, Free Press Journal. Deposits Rs 500-1.5 lakh per FY incl. minor's account, instalments in multiples of Rs 50, excess earns no interest, revival Rs 50 fee + Rs 500 per year: Central Bank of India page, housing.com, IndiaFilings (PPF Scheme 2019). Interest on lowest balance between 5th and end of month, credited at year end; loans after 2 yrs before 5 yrs, 25% of balance at end of second preceding year, repay principal within 36 months, no new loan until repaid; withdrawals after 5 yrs from end of opening year, 50% of lower of balance end of 4th preceding yr / preceding yr; premature closure after 5 yrs on grounds (life-threatening disease, higher education, change in residency); extension blocks of 5 yrs, Form-4 within one year, withdrawals up to 60% of balance at start of block if extended without deposits: IndiaFilings summary of PPF Scheme 2019 (notified 12 Dec 2019). One account, no joint: IndiaFilings, Goodreturns. Loan interest 1% above PPF rate (earlier 2%): Navi. 1% interest reduction on premature closure: Axis Bank. Tax: 80C old regime, interest tax-free: Ujjivan SFB (EEE). Next rate review for Jan-Mar 2027 not predicted.",

@@ -12,6 +12,12 @@ export const dematAccountExplained: Article = {
   datePublished: "2026-12-05",
   dateModified: "2026-12-05",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1768055105681-7d2096c5165f",
+    alt: "Stock market charts on a tablet and screens",
+    credit: "Jakub Żerdzicki",
+    creditUrl: "https://unsplash.com/photos/j_hho1mE47s",
+  },
   keywords: ["what is demat account", "demat vs trading account", "basic services demat account", "bsda amc", "demat nomination rules 2026", "nsdl cdsl"],
   verifyNote:
     "BSDA: SEBI circular SEBI/HO/MIRSD/POD-1/P/CIR/2024/91 dated 28 Jun 2024, effective 1 Sep 2024; holdings up to Rs 4 lakh nil AMC, Rs 4-10 lakh max Rs 100, above Rs 10 lakh not BSDA (TaxGuru copy, Business Standard). Earlier BSDA cap Rs 2 lakh: Business Standard, Tribune. Nomination: SEBI circular SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676 dated 29 May 2026, effective 1 Sep 2026: up to 3 nominees; single-holder accounts opened from then must nominate or opt out; optional for joint accounts (NSDL copy). Jan 2025 circular had allowed 10 nominees: Moneylife, Upstox. Online nomination via NSDL/CDSL portals: NSDL page, Alice Blue. NSDL and CDSL as depositories: SEBI/NSDL documents. Brokerage and account-opening charges deliberately not quoted (vary by DP).",

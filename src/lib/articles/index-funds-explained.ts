@@ -12,6 +12,12 @@ export const indexFundsExplained: Article = {
   datePublished: "2026-12-08",
   dateModified: "2026-12-08",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1591696205602-2f950c417cb9",
+    alt: "A stock market chart on a laptop screen",
+    credit: "Markus Winkler",
+    creditUrl: "https://unsplash.com/photos/IrRbSND5EUc",
+  },
   keywords: ["index funds explained", "what is an index fund", "index fund expense ratio", "tracking error index fund", "index fund vs etf", "index fund tax india"],
   verifyNote:
     "95% of total assets in index securities: SEBI categorisation circular SEBI/HO/IMD/DF3/CIR/P/2017/114 dated 6 Oct 2017 (as summarised by Oquilia). Tracking error max 2% for equity ETFs/index funds, daily disclosure of 1-yr rolling TE, monthly tracking difference: SEBI passive funds circular 23 May 2022 (Moneylife 24 May 2022). Index needs at least 10 stocks, top 3 max 65%: SEBI Jan 2019 norms (Business Standard). BER cap for index funds and ETFs cut from 1% (TER) to 0.9% (BER), new MF Regulations 2026 effective 1 Apr 2026: Business Standard 18 Dec 2025 and 16 Jan 2026. Index funds taxed as equity-oriented (Upstox); STCG 20%, LTCG 12.5% above Rs 1.25 lakh after 12 months, from 23 Jul 2024 (ClearTax, Finnovate). Passive AUM 16.4% of industry (Rs 10.95 lakh cr of 66.7 lakh cr) from SEBI board paper Oct 2024 - not used in text as it is dated. No fund names or return figures used.",

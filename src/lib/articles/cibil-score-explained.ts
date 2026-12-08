@@ -12,6 +12,12 @@ export const cibilScoreExplained: Article = {
   datePublished: "2026-12-04",
   dateModified: "2026-12-04",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1556742031-c6961e8560b0",
+    alt: "A person paying with a credit card at a payment terminal",
+    credit: "Clay Banks",
+    creditUrl: "https://unsplash.com/photos/tgquMvhNLc4",
+  },
   keywords: ["cibil score", "credit score india", "free credit report rbi", "cibil score range", "how to improve cibil score", "cibil dispute", "credit report error compensation"],
   verifyNote:
     "Range 300-900, four factors (payment history, credit mix, multiple enquiries, high credit utilisation), 79% of loans to >750: CIBIL blog. NA/NH = no credit history: Axis Bank. RBI Master Direction (Credit Information Reporting) Directions 2025, 6 Jan 2025: fortnightly updating as on 15th and last day (para 6(1)(b)); one free full credit report incl. score per calendar year (para 9(1)(i)); SMS/email alerts when report accessed and when default reported (para 16(1)); 30-day overall complaint limit, CI 21 days, CIC 9 days; Rs 100 per calendar day compensation, credited within 5 working days; score-model complaints excluded (para 17). CRIF High Mark and Equifax as RBI-registered CICs: RBI draft directions list. Factor weights deliberately omitted: published percentages differ between sources and CIBIL does not publish them.",

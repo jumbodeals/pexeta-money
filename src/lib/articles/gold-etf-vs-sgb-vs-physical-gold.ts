@@ -12,6 +12,12 @@ export const goldEtfVsSgbVsPhysicalGold: Article = {
   datePublished: "2026-12-06",
   dateModified: "2026-12-06",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1624365168056-daf44387e2ae",
+    alt: "A pile of gold bars and coins",
+    credit: "Zlaťáky.cz",
+    creditUrl: "https://unsplash.com/photos/y7jRMXOz7pE",
+  },
   keywords: ["gold etf vs sgb", "gold etf vs physical gold", "sovereign gold bond tax 2026", "gold etf tax", "physical gold gst", "is sgb still available"],
   verifyNote:
     "Gold ETF LTCG >12 months at 12.5%, STCG slab; physical gold >24 months 12.5%; no GST on ETF units; 3% GST on physical gold; making charges on jewellery; ETF costs = expense ratio + brokerage; ETF market price can differ from NAV: Business Standard (May 2025), Bajaj AMC, ClearTax, Aditya Birla Capital, Upstox. CBIC: 3% GST on retail jewellery sale on total value incl. making charges per 5paisa (Nov 2026); other sources say 5% on making charges, so no rate on making charges stated. SGB: last tranche 2023-24 Series IV Feb 2024, no new issues; Finance Ministry called it expensive borrowing: Business Today Jan 2026, Business Standard, Wikipedia. SGB interest 2.5% a year: ClearTax. Budget 2026 / IT Act 2025 s.70(1)(x) from 1 Apr 2026: exemption only for original subscriber holding till maturity; secondary-market buyers and premature redemption taxable: NISM, ClearTax, Upstox, Value Research. Secondary-market SGB taxed: LTCG 12.5% after 12 months per Aditya Birla Capital. Making-charge percentages differ widely across sources: not quoted. No return comparison or view on gold prices.",

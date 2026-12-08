@@ -12,6 +12,12 @@ export const healthInsuranceBasics: Article = {
   datePublished: "2026-12-05",
   dateModified: "2026-12-05",
   readMinutes: 7,
+  image: {
+    src: "https://images.unsplash.com/photo-1666887359800-60e37f543dbd",
+    alt: "A person in a white coat with a stethoscope",
+    credit: "Nappy",
+    creditUrl: "https://unsplash.com/photos/ty86ci2_iCc",
+  },
   keywords: ["health insurance basics", "room rent limit proportionate deduction", "co-payment health insurance", "pre-existing disease waiting period 3 years", "moratorium period 5 years", "family floater sum insured"],
   verifyNote:
     "Maximum waiting period 36 months (PED and specific), floater definition: IRDAI Health Dept FAQ. PED 4 to 3 years, specific disease 4 to 3, moratorium 8 to 5, policies for all ages, from 1 Apr 2024 under IRDAI (Insurance Products) Regulations 2024 / Master Circular 29 May 2024: Policybazaar, ICICI Lombard, HDFC ERGO, Angel One. Cashless decision within 3 hours: Outlook Money quoting the IRDAI instruction. Claims not rejected solely for late intimation/missing paperwork: Ditto (2024 Master Circular). Proportionate deduction excludes pharmacy, consumables, implants, diagnostics and ICU under 2024 circular: Outlook Money; Zurich Kotak notes the change. Co-pay worked example (20% of Rs 4 lakh): Outlook Money. Room-rent and co-pay apply separately: ManipalCigna. Worked example computed by hand: Rs 5,000 limit vs Rs 10,000 room, 5 days, Rs 1,00,000 associated, Rs 80,000 excluded items.",

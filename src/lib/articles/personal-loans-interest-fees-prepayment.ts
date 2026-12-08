@@ -12,6 +12,12 @@ export const personalLoansInterestFeesPrepayment: Article = {
   datePublished: "2026-12-07",
   dateModified: "2026-12-07",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1764231467852-b609a742e082",
+    alt: "Hands signing a document next to a calculator",
+    credit: "Jakub Żerdzicki",
+    creditUrl: "https://unsplash.com/photos/WTgGFO_gGW8",
+  },
   keywords: ["personal loan interest rate", "personal loan processing fee", "personal loan prepayment charges", "key facts statement apr", "personal loan emi"],
   verifyNote:
     "KFS: RBI circular RBI/2024-25/18 DOR.STR.REC.13/13.03.00/2024-25 dated 15 Apr 2024; KFS = key facts in simple standardised format; APR = annual cost incl. interest and all other charges; KFS includes APR computation sheet and amortisation schedule; applies to all new retail and MSME term loans sanctioned on/after 1 Oct 2024 (RBI). KFS format lists processing fees, insurance charges, valuation fees, penal charges, foreclosure charges (RBI annex). Prepayment: RBI (Pre-payment Charges on Loans) Directions 2025, RBI/2025-26/64 dated 2 Jul 2025, apply to loans sanctioned/renewed on/after 1 Jan 2026; no pre-payment charges on floating rate loans to individuals for non-business purposes; no lock-in; dual-rate depends on whether floating at prepayment; charges in other cases must be disclosed in sanction letter and agreement: RBI, Tribune, Angel One. EMI examples computed by us with the standard reducing-balance formula: Rs 5 lakh, 12%/36m EMI 16,607 interest 97,858; 12%/60m EMI 11,122 interest 1,67,333; 16%/36m EMI 17,579 interest 1,32,827. No rate ranges or lender fee ranges quoted (vary by lender and profile).",

@@ -12,6 +12,8 @@ import { ppfExplained } from "./ppf-explained";
 import { goldEtfVsSgbVsPhysicalGold } from "./gold-etf-vs-sgb-vs-physical-gold";
 import { oldVsNewTaxRegime202627 } from "./old-vs-new-tax-regime-2026-27";
 import { personalLoansInterestFeesPrepayment } from "./personal-loans-interest-fees-prepayment";
+import { indexFundsExplained } from "./index-funds-explained";
+import { howBankExchangeRatesWork } from "./how-bank-exchange-rates-work";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -26,6 +28,8 @@ export const ARTICLES: Article[] = [
   goldEtfVsSgbVsPhysicalGold,
   oldVsNewTaxRegime202627,
   personalLoansInterestFeesPrepayment,
+  indexFundsExplained,
+  howBankExchangeRatesWork,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

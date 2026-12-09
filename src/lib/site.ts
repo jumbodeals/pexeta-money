@@ -2,6 +2,7 @@
 export const SITE_URL = "https://www.pexeta.money";
 export const SITE_NAME = "Pexeta Money";
 export const SITE_TAGLINE = "Understand money. Decide better.";
+export const SITE_PROMISE = "What’s happening with your money, why, and how it works, with every number sourced.";
 
 export const EDITOR = {
   name: "Balasubramanian VA",

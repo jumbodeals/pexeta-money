@@ -4,7 +4,7 @@ import { PILLARS, topicsInPillar } from "@/lib/topics";
 import { ARTICLES, articlesInTopic, latestArticles } from "@/lib/articles";
 import ArticleCard, { Cover, TopicTag } from "@/components/ArticleCard";
 import CalcList from "@/components/CalcList";
-import { EDITOR, SITE_TAGLINE } from "@/lib/site";
+import { EDITOR, SITE_TAGLINE, SITE_PROMISE } from "@/lib/site";
 import { PILLAR_TONE, TOPIC_ICON } from "@/lib/theme";
 
 export default function Home() {
@@ -50,6 +50,12 @@ export default function Home() {
           <h2 className="border-b-2 border-navy pb-1 text-sm font-extrabold uppercase tracking-wider">Calculators</h2>
           <div className="mt-3"><CalcList compact limit={6} /></div>
         </aside>
+      </section>
+
+      {/* Promise */}
+      <section className="mt-10 rounded-2xl bg-navy px-6 py-6 text-white sm:px-8">
+        <p className="headline text-2xl font-bold leading-snug sm:text-3xl">{SITE_PROMISE}</p>
+        <p className="mt-2 max-w-3xl text-slate-300">When money makes the news, we explain the subject behind it: what it is, what moves it and how it works in India. Our guides cover the basics, and our calculators let you work out the numbers for yourself.</p>
       </section>
 
       {/* Trust strip */}

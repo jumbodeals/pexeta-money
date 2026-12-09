@@ -14,6 +14,8 @@ import { oldVsNewTaxRegime202627 } from "./old-vs-new-tax-regime-2026-27";
 import { personalLoansInterestFeesPrepayment } from "./personal-loans-interest-fees-prepayment";
 import { indexFundsExplained } from "./index-funds-explained";
 import { howBankExchangeRatesWork } from "./how-bank-exchange-rates-work";
+import { recurringDepositInterestTax } from "./recurring-deposit-interest-tax";
+import { reitsExplained } from "./reits-explained";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -30,6 +32,8 @@ export const ARTICLES: Article[] = [
   personalLoansInterestFeesPrepayment,
   indexFundsExplained,
   howBankExchangeRatesWork,
+  recurringDepositInterestTax,
+  reitsExplained,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

@@ -1,5 +1,5 @@
 // lib/site.ts: site-wide constants.
-export const SITE_URL = "https://pexeta.money";
+export const SITE_URL = "https://www.pexeta.money";
 export const SITE_NAME = "Pexeta Money";
 export const SITE_TAGLINE = "Understand money. Decide better.";
 

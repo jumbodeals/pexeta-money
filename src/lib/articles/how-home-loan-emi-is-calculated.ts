@@ -77,7 +77,7 @@ export const howHomeLoanEmiIsCalculated: Article = {
       { title: "Reserve Bank of India: Reset of Floating Interest Rate on EMI based Personal Loans (RBI/2023-24/55, 18 Aug 2023, updated 1 Oct 2025)", url: "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529", note: "Disclosure, options at reset, quarterly statements, fixed-rate switch" },
       { title: "Reserve Bank of India: FAQs on the reset of floating interest rate circular", url: "https://rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3687", note: "Applies to EMI-based personal loans including housing loans" },
       { title: "Reserve Bank of India: Pre-payment Charges on Loans Directions, 2025 (RBI/2025-26/64, 2 Jul 2025)", url: "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12878", note: "No pre-payment charges on floating-rate non-business loans to individuals from 1 Jan 2026" },
-      { title: "Pexeta Money EMI calculator", url: "https://pexeta.money/calculators/emi-calculator", note: "Worked-example figures use the standard reducing-balance formula" },
+      { title: "Pexeta Money EMI calculator", url: "https://www.pexeta.money/calculators/emi-calculator", note: "Worked-example figures use the standard reducing-balance formula" },
     ] },
   ],
 };

@@ -21,7 +21,7 @@ export const EDITOR = {
 };
 export const AUTHOR_URL = `/author/${"balasubramanian-va"}`;
 
-export const CONTACT_EMAIL = "hello@pexeta.money";
+export const CONTACT_EMAIL = "bala@pexeta.in";
 
 export const DISCLAIMER_SHORT =
   "Pexeta Money publishes education only. Nothing here is investment, tax or legal advice, or a recommendation to buy or sell any product. Check with a SEBI-registered adviser or a qualified professional before you decide.";

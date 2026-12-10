@@ -16,6 +16,8 @@ import { indexFundsExplained } from "./index-funds-explained";
 import { howBankExchangeRatesWork } from "./how-bank-exchange-rates-work";
 import { recurringDepositInterestTax } from "./recurring-deposit-interest-tax";
 import { reitsExplained } from "./reits-explained";
+import { emergencyFundHowMuchWhere } from "./emergency-fund-how-much-where";
+import { howIposWorkUpiAsbaAllotmentListing } from "./how-ipos-work-upi-asba-allotment-listing";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -34,6 +36,8 @@ export const ARTICLES: Article[] = [
   howBankExchangeRatesWork,
   recurringDepositInterestTax,
   reitsExplained,
+  emergencyFundHowMuchWhere,
+  howIposWorkUpiAsbaAllotmentListing,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

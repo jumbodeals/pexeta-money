@@ -20,6 +20,8 @@ import { emergencyFundHowMuchWhere } from "./emergency-fund-how-much-where";
 import { howIposWorkUpiAsbaAllotmentListing } from "./how-ipos-work-upi-asba-allotment-listing";
 import { repoRateExplainedRbiHikeEmiFd } from "./repo-rate-explained-rbi-hike-emi-fd";
 import { howGoldPricesAreSetInIndia } from "./how-gold-prices-are-set-in-india";
+import { motorInsuranceThirdPartyVsComprehensive } from "./motor-insurance-third-party-vs-comprehensive";
+import { ncdsDebenturesExplained } from "./ncds-debentures-explained";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -42,6 +44,8 @@ export const ARTICLES: Article[] = [
   howIposWorkUpiAsbaAllotmentListing,
   repoRateExplainedRbiHikeEmiFd,
   howGoldPricesAreSetInIndia,
+  motorInsuranceThirdPartyVsComprehensive,
+  ncdsDebenturesExplained,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

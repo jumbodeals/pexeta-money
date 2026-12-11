@@ -18,6 +18,7 @@ export const TOPIC_ICON: Record<string, LucideIcon> = {
   insurance: ShieldCheck,
   forex: Globe,
   "money-basics": Wallet,
+  "business-and-schemes": Landmark,
   "mutual-funds": ChartColumn,
   equity: ChartLine,
   "debentures-and-bonds": Landmark,

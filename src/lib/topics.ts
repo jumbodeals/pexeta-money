@@ -24,6 +24,7 @@ export const TOPICS: Topic[] = [
   { slug: "peer-to-peer-lending", name: "Peer-to-Peer Lending", pillar: "alternatives", intro: "RBI-regulated P2P platforms: how lending works and the limits.", explainerOnly: true },
   { slug: "angel-investment", name: "Angel Investment", pillar: "alternatives", intro: "Investing in early-stage startups as an individual.", explainerOnly: true },
   { slug: "venture-capital", name: "Venture Capital", pillar: "alternatives", intro: "How VC funds work and who can invest in them.", explainerOnly: true },
+  { slug: "business-and-schemes", name: "Business & Govt Schemes", pillar: "everyday-money", intro: "Government schemes for businesses and entrepreneurs: who qualifies, what support they offer and how to apply." },
   { slug: "money-basics", name: "Money Basics", pillar: "everyday-money", intro: "Budgeting, emergency funds, credit scores and income tax basics." },
 ];
 

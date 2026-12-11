@@ -12,6 +12,12 @@ export const motorInsuranceThirdPartyVsComprehensive: Article = {
   datePublished: "2026-12-11",
   dateModified: "2026-12-11",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1632040804304-4094a1a63be7",
+    alt: "A busy city street filled with traffic",
+    credit: "Marvin Castelino",
+    creditUrl: "https://unsplash.com/photos/a-busy-city-street-filled-with-lots-of-traffic-ubuHwvxeV4I",
+  },
   keywords: ["third party vs comprehensive insurance", "motor insurance india", "car insurance ncb", "idv depreciation", "own damage insurance", "compulsory personal accident cover"],
   verifyNote:
     "TP mandatory for all vehicles on public roads (IRDAI policyholder.gov.in; BankBazaar). NCB 20/25/35/45/50% on OD premium only; lost on a claim (policyholder.gov.in; Bajaj Allianz; Universal Sompo). NCB lost if not renewed within 90 days of expiry (BankBazaar; Bajaj Allianz bike). IDV depreciation 5/15/20/30/40/50%, above 5 years mutually agreed (Aditya Birla Capital; Zurich Kotak). Total loss above 75% of IDV (BankBazaar). New vehicles: 3-year TP for cars, 5-year for two-wheelers, from 1 Sep 2018 after SC order July 2018 (ICICI Lombard; Legal500). Long-term OD withdrawn Jun 2020; standalone OD allowed by circular June 2019 (Autocar India; BloombergQuint). CPA Rs 15 lakh since Sep 2018 after Madras HC; standalone CPA from 1 Jan 2019; not needed if you already have PA cover of at least Rs 15 lakh (ICICI Lombard; Business Standard; Bajaj Allianz). TP premium set by IRDAI; OD depends on IDV (Aditya Birla Capital). No GST rate stated (not checked post GST 2.0).",

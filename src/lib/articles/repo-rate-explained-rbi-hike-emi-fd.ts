@@ -12,6 +12,12 @@ export const repoRateExplainedRbiHikeEmiFd: Article = {
   datePublished: "2026-12-10",
   dateModified: "2026-12-10",
   readMinutes: 7,
+  image: {
+    src: "https://images.unsplash.com/photo-1565371767810-ef913a6c8315",
+    alt: "Close-up of Indian rupee banknotes",
+    credit: "rupixen",
+    creditUrl: "https://unsplash.com/photos/indian-rupee-banknote-lot-close-up-photography-5lw6CLBZlCg",
+  },
   keywords: ["repo rate", "repo rate today", "rbi repo rate hike december 2026", "repo rate meaning", "repo rate and home loan emi", "repo rate and fd rates", "what is repo rate"],
   verifyNote:
     "Topical primer (approved by Bala 10 Dec 2026). Decision 4 Dec 2026: repo 6.00% (+50 bps), stance calibrated tightening, SDF 5.75%, MSF/bank rate 6.25%; Oct 2026 hike to 5.50% was first since Feb 2023; Governor quote on major economies (Gulf News 4 Dec 2026; Upstox live blog). CPI Oct 2026 6.09% (Sep 5.54%), food 8.94%, released 12 Nov 2026 by MoSPI, base 2024 (DD India; Policy Edge; Down To Earth). Target 4% +/-2 (Down To Earth). History: 6.5% Feb 2025 then cuts Feb/Apr 25 bps, Jun 50 bps to 5.5% (Deccan Herald/PTI; Business Standard); Dec 2025 cut to 5.25% (RBI press release prid 61749). 2022 hikes: May 2022 +40 bps (Business Standard), Aug 2022 4.90 to 5.40 (Business Standard), Sep 2022 to 5.90 (Business Standard). Bank moves Dec 2026 and EBLR rules: as JR blog of same date. Bank of Maharashtra FD hike up to 1.25% (Upstox). No predictions. When RBI next changes the repo, update this article (don't create a new one).",

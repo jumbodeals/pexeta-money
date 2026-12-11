@@ -12,6 +12,12 @@ export const kheloIndiaSportsGoodsManufacturingScheme: Article = {
   datePublished: "2026-12-11",
   dateModified: "2026-12-11",
   readMinutes: 7,
+  image: {
+    src: "https://images.unsplash.com/photo-1758791184255-411236a49346",
+    alt: "Cricket bat leaning against a stone wall",
+    credit: "Village Cricket Co",
+    creditUrl: "https://unsplash.com/photos/cricket-bat-leaning-against-a-stone-wall-KGrQ_DNABik",
+  },
   keywords: [
     "khelo india sports goods manufacturing scheme",
     "sports goods manufacturing scheme 2026",

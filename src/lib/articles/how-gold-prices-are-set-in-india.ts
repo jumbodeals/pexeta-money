@@ -12,6 +12,12 @@ export const howGoldPricesAreSetInIndia: Article = {
   datePublished: "2026-12-10",
   dateModified: "2026-12-10",
   readMinutes: 7,
+  image: {
+    src: "https://images.unsplash.com/photo-1610375461246-83df859d849d",
+    alt: "Stacked gold bullion bars",
+    credit: "Jingming Pan",
+    creditUrl: "https://unsplash.com/photos/stacked-gold-bullion-bars-iYsrkq5qq0Q",
+  },
   keywords: ["how gold price is decided in india", "gold rate today", "ibja gold rate", "gold import duty 2026", "gst on gold jewellery", "why gold price changes daily"],
   verifyNote:
     "Topical primer (approved by Bala 10 Dec 2026). IBJA 24K: 4 Dec 2026 opening Rs 1,25,242 (The Open Press); 9 Dec morning Rs 1,28,075, down Rs 891 from previous close Rs 1,28,966 (Repute Today; Timesbull). MCX Dec gold +2.24% to ~Rs 1.30 lakh in week to 4 Dec; international futures +3% (CNBC-TV18 via TradingView, 7 Dec). Reasons attributed: investors assessing US rate outlook before Fed's 8-9 Dec meeting (CNBC-TV18; JournalArta); Manav Modi, Motilal Oswal: central bank buying, gold ETF recovery, safe-haven demand during crypto selloff (JournalArta); Fawad Razaqzada, Forex.com: dollar stalled (Business Recorder, 10 Dec). Fed outcome not stated (reports conflicting on timing). IBJA polling: twice daily, published ~12:05 pm and 5:05 pm (IBJA spot polling PDF); collected from bullion dealers (Aditya Birla Capital). Duty: 6% (5% BCD + 1% AIDC) until 12 May 2026; 15% (10% + 5%) from 13 May 2026, Customs Notification 16/2026 (Goodreturns; NewsFirst; Oneindia). Duty history: 2021 BCD 7.5% + AIDC 2.5%; July 2022 ~15%; July 2024 6% (IIFL; Mining.com). GST 3% on gold value, 5% on making charges (Aditya Birla Capital; Razorpay; Tally). No predictions. Update this article when gold is in the news again.",

@@ -12,6 +12,12 @@ export const ncdsDebenturesExplained: Article = {
   datePublished: "2026-12-11",
   dateModified: "2026-12-11",
   readMinutes: 6,
+  image: {
+    src: "https://images.unsplash.com/photo-1565514158740-064f34bd6cfd",
+    alt: "A pen beside coins on Indian rupee banknotes",
+    credit: "rupixen",
+    creditUrl: "https://unsplash.com/photos/gray-pen-beside-coins-on-indian-rupee-banknotes-pbgYcq3_Zx0",
+  },
   keywords: ["ncd meaning", "non convertible debentures", "secured vs unsecured ncd", "ncd credit rating", "ncd taxation", "how to buy ncd"],
   verifyNote:
     "NCD definition, cannot convert to shares, public issue vs private placement, listed and tradable (Chittorgarh; Angel One; Fyers). Secured vs unsecured (5paisa; ICICI Direct; IIFL). Credit ratings by SEBI-registered agencies; AAA highest safety to D default; BBB and above investment grade (Chittorgarh; CRISIL; Bajaj Finserv; Upstox). Coupon inversely linked to rating (Business Standard 2020). Interest taxed at slab as income from other sources; no TDS on listed demat securities per s.193 (IIFL; Chittorgarh) - section reference omitted in body because Income-tax Act 2025 renumbered sections from Apr 2026. Budget 2024: listed debentures LTCG 12.5% after 12 months; unlisted debentures taxed at slab regardless of holding (Deloitte; Taxmann; TaxGuru). SEBI 3 Jul 2024: face value Rs 10,000 for privately placed listed debt (was Rs 1 lakh), conditions incl. merchant banker and plain vanilla (Taxmann; Khaitan; PTI/Udayavani); 18 Dec 2025 extended to zero-coupon (TaxGuru). DICGC cover is for bank deposits (5paisa comparison). IL&FS 2018 and DHFL 2019 defaults with investment-grade ratings (Upstox). No buy/sell advice; no current yields quoted.",

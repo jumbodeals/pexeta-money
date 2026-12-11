@@ -12,6 +12,12 @@ export const warCrudeOilGoldHowTheyAreLinked: Article = {
   datePublished: "2026-12-11",
   dateModified: "2026-12-11",
   readMinutes: 8,
+  image: {
+    src: "https://images.unsplash.com/photo-1516199423456-1f1e91b06f25",
+    alt: "Oil pump jack silhouetted against a red sunset",
+    credit: "Zbynek Burival",
+    creditUrl: "https://unsplash.com/photos/oil-pump-jack-silhouette-against-red-sunset-GrmwVnVSSdU",
+  },
   keywords: [
     "war and gold price",
     "war and crude oil price",

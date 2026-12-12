@@ -26,6 +26,8 @@ import { kheloIndiaSportsGoodsManufacturingScheme } from "./khelo-india-sports-g
 import { warCrudeOilGoldHowTheyAreLinked } from "./war-crude-oil-gold-how-they-are-linked";
 import { hraExemptionExplained8Cities } from "./hra-exemption-explained-8-cities";
 import { elssFundsLockInTaxDeduction } from "./elss-funds-lock-in-tax-deduction";
+import { goldPriceFallGoldLoanMarginCallLtv } from "./gold-price-fall-gold-loan-margin-call-ltv";
+import { whyRupeeKeepsFallingAgainstDollar95 } from "./why-rupee-keeps-falling-against-dollar-95";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -54,6 +56,8 @@ export const ARTICLES: Article[] = [
   warCrudeOilGoldHowTheyAreLinked,
   hraExemptionExplained8Cities,
   elssFundsLockInTaxDeduction,
+  goldPriceFallGoldLoanMarginCallLtv,
+  whyRupeeKeepsFallingAgainstDollar95,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

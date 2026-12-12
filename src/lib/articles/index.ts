@@ -24,6 +24,8 @@ import { motorInsuranceThirdPartyVsComprehensive } from "./motor-insurance-third
 import { ncdsDebenturesExplained } from "./ncds-debentures-explained";
 import { kheloIndiaSportsGoodsManufacturingScheme } from "./khelo-india-sports-goods-manufacturing-scheme";
 import { warCrudeOilGoldHowTheyAreLinked } from "./war-crude-oil-gold-how-they-are-linked";
+import { hraExemptionExplained8Cities } from "./hra-exemption-explained-8-cities";
+import { elssFundsLockInTaxDeduction } from "./elss-funds-lock-in-tax-deduction";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -50,6 +52,8 @@ export const ARTICLES: Article[] = [
   ncdsDebenturesExplained,
   kheloIndiaSportsGoodsManufacturingScheme,
   warCrudeOilGoldHowTheyAreLinked,
+  hraExemptionExplained8Cities,
+  elssFundsLockInTaxDeduction,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

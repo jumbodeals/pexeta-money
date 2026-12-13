@@ -28,6 +28,10 @@ import { hraExemptionExplained8Cities } from "./hra-exemption-explained-8-cities
 import { elssFundsLockInTaxDeduction } from "./elss-funds-lock-in-tax-deduction";
 import { goldPriceFallGoldLoanMarginCallLtv } from "./gold-price-fall-gold-loan-margin-call-ltv";
 import { whyRupeeKeepsFallingAgainstDollar95 } from "./why-rupee-keeps-falling-against-dollar-95";
+import { homeLoanPrepaymentEmiTenureInterest } from "./home-loan-prepayment-emi-tenure-interest";
+import { cryptoTaxIndia30PercentTdsLoss } from "./crypto-tax-india-30-percent-tds-loss";
+import { monthlyIncomeVsGrowthInvestments } from "./monthly-income-vs-growth-investments";
+import { howMuchLoanEmiIsSafeSalaryFoir } from "./how-much-loan-emi-is-safe-salary-foir";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -58,6 +62,10 @@ export const ARTICLES: Article[] = [
   elssFundsLockInTaxDeduction,
   goldPriceFallGoldLoanMarginCallLtv,
   whyRupeeKeepsFallingAgainstDollar95,
+  homeLoanPrepaymentEmiTenureInterest,
+  cryptoTaxIndia30PercentTdsLoss,
+  monthlyIncomeVsGrowthInvestments,
+  howMuchLoanEmiIsSafeSalaryFoir,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

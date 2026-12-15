@@ -36,6 +36,8 @@ import { seniorCitizensSavingsScheme } from "./senior-citizens-savings-scheme-sc
 import { silverEtfAndSilverFundsIndia } from "./silver-etf-and-silver-funds-india";
 import { capitalGainsTaxSharesMutualFunds } from "./capital-gains-tax-shares-mutual-funds";
 import { sendingMoneyAbroadLrsTcs } from "./sending-money-abroad-lrs-limit-tcs";
+import { foreignInvestorsSellingIndianSharesSip } from "./foreign-investors-selling-indian-shares-sip";
+import { smallSavingsInterestRatesHowSet } from "./small-savings-interest-rates-how-set-january-2027";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -74,6 +76,8 @@ export const ARTICLES: Article[] = [
   silverEtfAndSilverFundsIndia,
   capitalGainsTaxSharesMutualFunds,
   sendingMoneyAbroadLrsTcs,
+  foreignInvestorsSellingIndianSharesSip,
+  smallSavingsInterestRatesHowSet,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

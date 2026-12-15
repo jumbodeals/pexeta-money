@@ -34,6 +34,8 @@ import { monthlyIncomeVsGrowthInvestments } from "./monthly-income-vs-growth-inv
 import { howMuchLoanEmiIsSafeSalaryFoir } from "./how-much-loan-emi-is-safe-salary-foir";
 import { seniorCitizensSavingsScheme } from "./senior-citizens-savings-scheme-scss";
 import { silverEtfAndSilverFundsIndia } from "./silver-etf-and-silver-funds-india";
+import { capitalGainsTaxSharesMutualFunds } from "./capital-gains-tax-shares-mutual-funds";
+import { sendingMoneyAbroadLrsTcs } from "./sending-money-abroad-lrs-limit-tcs";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -70,6 +72,8 @@ export const ARTICLES: Article[] = [
   howMuchLoanEmiIsSafeSalaryFoir,
   seniorCitizensSavingsScheme,
   silverEtfAndSilverFundsIndia,
+  capitalGainsTaxSharesMutualFunds,
+  sendingMoneyAbroadLrsTcs,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

@@ -32,6 +32,8 @@ import { homeLoanPrepaymentEmiTenureInterest } from "./home-loan-prepayment-emi-
 import { cryptoTaxIndia30PercentTdsLoss } from "./crypto-tax-india-30-percent-tds-loss";
 import { monthlyIncomeVsGrowthInvestments } from "./monthly-income-vs-growth-investments";
 import { howMuchLoanEmiIsSafeSalaryFoir } from "./how-much-loan-emi-is-safe-salary-foir";
+import { seniorCitizensSavingsScheme } from "./senior-citizens-savings-scheme-scss";
+import { silverEtfAndSilverFundsIndia } from "./silver-etf-and-silver-funds-india";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -66,6 +68,8 @@ export const ARTICLES: Article[] = [
   cryptoTaxIndia30PercentTdsLoss,
   monthlyIncomeVsGrowthInvestments,
   howMuchLoanEmiIsSafeSalaryFoir,
+  seniorCitizensSavingsScheme,
+  silverEtfAndSilverFundsIndia,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

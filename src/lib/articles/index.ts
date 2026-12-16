@@ -35,6 +35,8 @@ import { howMuchLoanEmiIsSafeSalaryFoir } from "./how-much-loan-emi-is-safe-sala
 import { seniorCitizensSavingsScheme } from "./senior-citizens-savings-scheme-scss";
 import { belatedRevisedItrDeadline31December2026 } from "./belated-revised-itr-deadline-31-december-2026";
 import { sebiDigitalKycNriOciFromAbroad } from "./sebi-digital-kyc-nri-oci-from-abroad";
+import { criticalIllnessInsuranceExplained } from "./critical-illness-insurance-explained";
+import { howTheStockMarketWorksIndia } from "./how-the-stock-market-works-india";
 import { silverEtfAndSilverFundsIndia } from "./silver-etf-and-silver-funds-india";
 import { capitalGainsTaxSharesMutualFunds } from "./capital-gains-tax-shares-mutual-funds";
 import { sendingMoneyAbroadLrsTcs } from "./sending-money-abroad-lrs-limit-tcs";
@@ -77,6 +79,8 @@ export const ARTICLES: Article[] = [
   seniorCitizensSavingsScheme,
   belatedRevisedItrDeadline31December2026,
   sebiDigitalKycNriOciFromAbroad,
+  criticalIllnessInsuranceExplained,
+  howTheStockMarketWorksIndia,
   silverEtfAndSilverFundsIndia,
   capitalGainsTaxSharesMutualFunds,
   sendingMoneyAbroadLrsTcs,

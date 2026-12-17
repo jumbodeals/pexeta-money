@@ -42,6 +42,9 @@ import { capitalGainsTaxSharesMutualFunds } from "./capital-gains-tax-shares-mut
 import { sendingMoneyAbroadLrsTcs } from "./sending-money-abroad-lrs-limit-tcs";
 import { foreignInvestorsSellingIndianSharesSip } from "./foreign-investors-selling-indian-shares-sip";
 import { smallSavingsInterestRatesHowSet } from "./small-savings-interest-rates-how-set-january-2027";
+import { sbiCardFuelTransportFeeDecember2026 } from "./sbi-card-fuel-transport-fee-december-2026";
+import { goldLoansLtvInterestDefault } from "./gold-loans-ltv-interest-default";
+import { debtFundsExplainedTaxation } from "./debt-funds-explained-taxation";
 
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -86,6 +89,9 @@ export const ARTICLES: Article[] = [
   sendingMoneyAbroadLrsTcs,
   foreignInvestorsSellingIndianSharesSip,
   smallSavingsInterestRatesHowSet,
+  sbiCardFuelTransportFeeDecember2026,
+  goldLoansLtvInterestDefault,
+  debtFundsExplainedTaxation,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

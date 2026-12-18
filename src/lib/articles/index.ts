@@ -46,6 +46,9 @@ import { sbiCardFuelTransportFeeDecember2026 } from "./sbi-card-fuel-transport-f
 import { goldLoansLtvInterestDefault } from "./gold-loans-ltv-interest-default";
 import { debtFundsExplainedTaxation } from "./debt-funds-explained-taxation";
 
+import { npsChargesDecember2026 } from "./nps-charges-december-2026";
+import { gratuityExplained } from "./gratuity-explained";
+import { futuresOptionsSebiStudiesTraderLosses } from "./futures-options-sebi-studies-trader-losses";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
@@ -90,6 +93,9 @@ export const ARTICLES: Article[] = [
   foreignInvestorsSellingIndianSharesSip,
   smallSavingsInterestRatesHowSet,
   sbiCardFuelTransportFeeDecember2026,
+  npsChargesDecember2026,
+  gratuityExplained,
+  futuresOptionsSebiStudiesTraderLosses,
   goldLoansLtvInterestDefault,
   debtFundsExplainedTaxation,
 ];

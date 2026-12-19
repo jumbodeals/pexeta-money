@@ -49,6 +49,10 @@ import { debtFundsExplainedTaxation } from "./debt-funds-explained-taxation";
 import { npsChargesDecember2026 } from "./nps-charges-december-2026";
 import { gratuityExplained } from "./gratuity-explained";
 import { futuresOptionsSebiStudiesTraderLosses } from "./futures-options-sebi-studies-trader-losses";
+import { aadhaarFreeEmailUpdateDecember2026 } from "./aadhaar-free-email-update-december-2026";
+import { creditScoreWeeklyUpdatesRbi } from "./credit-score-weekly-updates-rbi";
+import { sukanyaSamriddhiYojanaExplained } from "./sukanya-samriddhi-yojana-explained";
+import { fullCostOfBuyingPropertyIndia } from "./full-cost-of-buying-property-india";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
@@ -96,6 +100,10 @@ export const ARTICLES: Article[] = [
   npsChargesDecember2026,
   gratuityExplained,
   futuresOptionsSebiStudiesTraderLosses,
+  aadhaarFreeEmailUpdateDecember2026,
+  creditScoreWeeklyUpdatesRbi,
+  sukanyaSamriddhiYojanaExplained,
+  fullCostOfBuyingPropertyIndia,
   goldLoansLtvInterestDefault,
   debtFundsExplainedTaxation,
 ];

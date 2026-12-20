@@ -53,6 +53,9 @@ import { aadhaarFreeEmailUpdateDecember2026 } from "./aadhaar-free-email-update-
 import { creditScoreWeeklyUpdatesRbi } from "./credit-score-weekly-updates-rbi";
 import { sukanyaSamriddhiYojanaExplained } from "./sukanya-samriddhi-yojana-explained";
 import { fullCostOfBuyingPropertyIndia } from "./full-cost-of-buying-property-india";
+import { whatsappScamAlertSebiInvestmentScams } from "./whatsapp-scam-alert-sebi-investment-scams";
+import { gstBasicsConsumersRatesCgstSgstBill } from "./gst-basics-consumers-rates-cgst-sgst-bill";
+import { p2pLendingRbiRulesLenders } from "./p2p-lending-rbi-rules-lenders";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
@@ -104,6 +107,9 @@ export const ARTICLES: Article[] = [
   creditScoreWeeklyUpdatesRbi,
   sukanyaSamriddhiYojanaExplained,
   fullCostOfBuyingPropertyIndia,
+  whatsappScamAlertSebiInvestmentScams,
+  gstBasicsConsumersRatesCgstSgstBill,
+  p2pLendingRbiRulesLenders,
   goldLoansLtvInterestDefault,
   debtFundsExplainedTaxation,
 ];

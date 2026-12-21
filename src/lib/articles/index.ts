@@ -56,6 +56,10 @@ import { fullCostOfBuyingPropertyIndia } from "./full-cost-of-buying-property-in
 import { whatsappScamAlertSebiInvestmentScams } from "./whatsapp-scam-alert-sebi-investment-scams";
 import { gstBasicsConsumersRatesCgstSgstBill } from "./gst-basics-consumers-rates-cgst-sgst-bill";
 import { p2pLendingRbiRulesLenders } from "./p2p-lending-rbi-rules-lenders";
+import { rbiDigitalFraudLiabilityCompensationJanuary2027 } from "./rbi-digital-fraud-liability-compensation-january-2027";
+import { rbiMisSellingDarkPatternsRulesJanuary2027 } from "./rbi-mis-selling-dark-patterns-rules-january-2027";
+import { educationLoansInterestMoratoriumTaxDeduction } from "./education-loans-interest-moratorium-tax-deduction";
+import { swpSystematicWithdrawalPlanMonthlyIncome } from "./swp-systematic-withdrawal-plan-monthly-income";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
@@ -110,6 +114,10 @@ export const ARTICLES: Article[] = [
   whatsappScamAlertSebiInvestmentScams,
   gstBasicsConsumersRatesCgstSgstBill,
   p2pLendingRbiRulesLenders,
+  rbiDigitalFraudLiabilityCompensationJanuary2027,
+  rbiMisSellingDarkPatternsRulesJanuary2027,
+  educationLoansInterestMoratoriumTaxDeduction,
+  swpSystematicWithdrawalPlanMonthlyIncome,
   goldLoansLtvInterestDefault,
   debtFundsExplainedTaxation,
 ];

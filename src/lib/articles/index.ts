@@ -1,5 +1,10 @@
 // lib/articles/index.ts: register every article here.
 import type { Article } from "./types";
+import { npsExplainedTier1Tier2WithdrawalsTax } from "./nps-explained-tier-1-tier-2-withdrawals-tax";
+import { howMuchDoYouNeedToRetireCorpus } from "./how-much-do-you-need-to-retire-corpus";
+import { lowerCaratGoldJewellery14k18k9kHallmark } from "./lower-carat-gold-jewellery-14k-18k-9k-hallmark";
+import { upperLayerNbfcRbiListingRuleExplained } from "./upper-layer-nbfc-rbi-listing-rule-explained";
+import { disinvestmentPsuStakeSaleOfsExplained } from "./disinvestment-psu-stake-sale-ofs-explained";
 import { howHomeLoanEmiIsCalculated } from "./how-home-loan-emi-is-calculated";
 import { fixedDepositInterestTdsInsurance } from "./fixed-deposit-interest-tds-insurance";
 import { whatIsSipHowItWorks } from "./what-is-sip-how-it-works";
@@ -120,6 +125,11 @@ export const ARTICLES: Article[] = [
   swpSystematicWithdrawalPlanMonthlyIncome,
   goldLoansLtvInterestDefault,
   debtFundsExplainedTaxation,
+  npsExplainedTier1Tier2WithdrawalsTax,
+  howMuchDoYouNeedToRetireCorpus,
+  lowerCaratGoldJewellery14k18k9kHallmark,
+  upperLayerNbfcRbiListingRuleExplained,
+  disinvestmentPsuStakeSaleOfsExplained,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

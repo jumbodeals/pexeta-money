@@ -1,6 +1,10 @@
 // lib/articles/index.ts: register every article here.
 import type { Article } from "./types";
 import { npsExplainedTier1Tier2WithdrawalsTax } from "./nps-explained-tier-1-tier-2-withdrawals-tax";
+import { termVsEndowmentVsUlip } from "./term-vs-endowment-vs-ulip";
+import { angelInvestingIndiaSebiAngelFunds } from "./angel-investing-india-sebi-angel-funds";
+import { esopTaxIndiaExerciseSaleStartups } from "./esop-tax-india-exercise-sale-startups";
+import { mutualFundNetSettlementApril2027 } from "./mutual-fund-net-settlement-april-2027";
 import { howMuchDoYouNeedToRetireCorpus } from "./how-much-do-you-need-to-retire-corpus";
 import { lowerCaratGoldJewellery14k18k9kHallmark } from "./lower-carat-gold-jewellery-14k-18k-9k-hallmark";
 import { upperLayerNbfcRbiListingRuleExplained } from "./upper-layer-nbfc-rbi-listing-rule-explained";
@@ -126,6 +130,10 @@ export const ARTICLES: Article[] = [
   goldLoansLtvInterestDefault,
   debtFundsExplainedTaxation,
   npsExplainedTier1Tier2WithdrawalsTax,
+  termVsEndowmentVsUlip,
+  angelInvestingIndiaSebiAngelFunds,
+  esopTaxIndiaExerciseSaleStartups,
+  mutualFundNetSettlementApril2027,
   howMuchDoYouNeedToRetireCorpus,
   lowerCaratGoldJewellery14k18k9kHallmark,
   upperLayerNbfcRbiListingRuleExplained,

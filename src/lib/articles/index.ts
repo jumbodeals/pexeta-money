@@ -5,6 +5,10 @@ import { termVsEndowmentVsUlip } from "./term-vs-endowment-vs-ulip";
 import { angelInvestingIndiaSebiAngelFunds } from "./angel-investing-india-sebi-angel-funds";
 import { esopTaxIndiaExerciseSaleStartups } from "./esop-tax-india-exercise-sale-startups";
 import { mutualFundNetSettlementApril2027 } from "./mutual-fund-net-settlement-april-2027";
+import { savingsAccountInterestCalculationSweepInFd } from "./savings-account-interest-calculation-sweep-in-fd";
+import { ventureCapitalFundsIndiaHowTheyWork } from "./venture-capital-funds-india-how-they-work";
+import { rbiEMandateRulesAutopay2026 } from "./rbi-e-mandate-rules-autopay-2026";
+import { rbiDomesticMoneyTransferRules2026CashLimits } from "./rbi-domestic-money-transfer-rules-2026-cash-limits";
 import { howMuchDoYouNeedToRetireCorpus } from "./how-much-do-you-need-to-retire-corpus";
 import { lowerCaratGoldJewellery14k18k9kHallmark } from "./lower-carat-gold-jewellery-14k-18k-9k-hallmark";
 import { upperLayerNbfcRbiListingRuleExplained } from "./upper-layer-nbfc-rbi-listing-rule-explained";
@@ -134,6 +138,10 @@ export const ARTICLES: Article[] = [
   angelInvestingIndiaSebiAngelFunds,
   esopTaxIndiaExerciseSaleStartups,
   mutualFundNetSettlementApril2027,
+  savingsAccountInterestCalculationSweepInFd,
+  ventureCapitalFundsIndiaHowTheyWork,
+  rbiEMandateRulesAutopay2026,
+  rbiDomesticMoneyTransferRules2026CashLimits,
   howMuchDoYouNeedToRetireCorpus,
   lowerCaratGoldJewellery14k18k9kHallmark,
   upperLayerNbfcRbiListingRuleExplained,

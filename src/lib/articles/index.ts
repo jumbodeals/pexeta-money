@@ -7,6 +7,8 @@ import { esopTaxIndiaExerciseSaleStartups } from "./esop-tax-india-exercise-sale
 import { mutualFundNetSettlementApril2027 } from "./mutual-fund-net-settlement-april-2027";
 import { savingsAccountInterestCalculationSweepInFd } from "./savings-account-interest-calculation-sweep-in-fd";
 import { ventureCapitalFundsIndiaHowTheyWork } from "./venture-capital-funds-india-how-they-work";
+import { mutualFundCategoriesLargeMidSmallFlexiCap } from "./mutual-fund-categories-large-mid-small-flexi-cap";
+import { creditCardBillingCycleInterestFreePeriodMinimumDue } from "./credit-card-billing-cycle-interest-free-period-minimum-due";
 import { rbiEMandateRulesAutopay2026 } from "./rbi-e-mandate-rules-autopay-2026";
 import { rbiDomesticMoneyTransferRules2026CashLimits } from "./rbi-domestic-money-transfer-rules-2026-cash-limits";
 import { howMuchDoYouNeedToRetireCorpus } from "./how-much-do-you-need-to-retire-corpus";
@@ -140,6 +142,8 @@ export const ARTICLES: Article[] = [
   mutualFundNetSettlementApril2027,
   savingsAccountInterestCalculationSweepInFd,
   ventureCapitalFundsIndiaHowTheyWork,
+  mutualFundCategoriesLargeMidSmallFlexiCap,
+  creditCardBillingCycleInterestFreePeriodMinimumDue,
   rbiEMandateRulesAutopay2026,
   rbiDomesticMoneyTransferRules2026CashLimits,
   howMuchDoYouNeedToRetireCorpus,

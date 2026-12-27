@@ -8,7 +8,7 @@ export const upiTransactionLimitsUpiLiteExplained: Article = {
     "How much you can pay through UPI: the standard ₹1 lakh limit, categories allowed up to ₹5 lakh a transaction, the limit for new users, biometric and UPI 123Pay limits, why your bank may allow less, and how UPI Lite works with its ₹1,000 and ₹5,000 limits.",
   excerpt:
     "Most UPI payments are capped at ₹1 lakh, but some categories allow up to ₹5 lakh, and banks can set lower limits. Here's what applies to you, and how UPI Lite handles small payments without a PIN.",
-  topic: "everyday-money",
+  topic: "money-basics",
   datePublished: "2026-12-27",
   dateModified: "2026-12-27",
   readMinutes: 4,

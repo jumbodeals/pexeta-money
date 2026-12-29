@@ -21,6 +21,10 @@ import { rbiRateHikes2026WhoGainsWhoPays } from "./rbi-rate-hikes-2026-who-gains
 import { bankSmsAlerts500ThresholdFraudRisk } from "./bank-sms-alerts-500-threshold-fraud-risk";
 import { rbiRetailDirectGovernmentBondsTBills } from "./rbi-retail-direct-government-bonds-t-bills";
 import { postOfficeSchemesComparedMisTdNscKvp } from "./post-office-schemes-compared-mis-td-nsc-kvp";
+import { fdReturnsVsInflationRealReturn2026 } from "./fd-returns-vs-inflation-real-return-2026";
+import { fixedVsFloatingHomeLoanRisingRates2026 } from "./fixed-vs-floating-home-loan-rising-rates-2026";
+import { hybridFundsBalancedAdvantageAggressiveArbitrage } from "./hybrid-funds-balanced-advantage-aggressive-arbitrage";
+import { loanAgainstPropertyVsPersonalLoanVsHomeLoanTopUp } from "./loan-against-property-vs-personal-loan-vs-home-loan-top-up";
 import { rbiEMandateRulesAutopay2026 } from "./rbi-e-mandate-rules-autopay-2026";
 import { rbiDomesticMoneyTransferRules2026CashLimits } from "./rbi-domestic-money-transfer-rules-2026-cash-limits";
 import { howMuchDoYouNeedToRetireCorpus } from "./how-much-do-you-need-to-retire-corpus";
@@ -168,6 +172,10 @@ export const ARTICLES: Article[] = [
   bankSmsAlerts500ThresholdFraudRisk,
   rbiRetailDirectGovernmentBondsTBills,
   postOfficeSchemesComparedMisTdNscKvp,
+  fdReturnsVsInflationRealReturn2026,
+  fixedVsFloatingHomeLoanRisingRates2026,
+  hybridFundsBalancedAdvantageAggressiveArbitrage,
+  loanAgainstPropertyVsPersonalLoanVsHomeLoanTopUp,
   rbiEMandateRulesAutopay2026,
   rbiDomesticMoneyTransferRules2026CashLimits,
   howMuchDoYouNeedToRetireCorpus,

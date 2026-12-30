@@ -91,6 +91,9 @@ import { rbiDigitalFraudLiabilityCompensationJanuary2027 } from "./rbi-digital-f
 import { rbiMisSellingDarkPatternsRulesJanuary2027 } from "./rbi-mis-selling-dark-patterns-rules-january-2027";
 import { educationLoansInterestMoratoriumTaxDeduction } from "./education-loans-interest-moratorium-tax-deduction";
 import { swpSystematicWithdrawalPlanMonthlyIncome } from "./swp-systematic-withdrawal-plan-monthly-income";
+import { deductionsOldTaxRegime80c80d80ccd1b } from "./deductions-old-tax-regime-80c-80d-80ccd-1b";
+import { revisedReturnFee234iTaxCompliancePush } from "./revised-return-fee-234i-tax-compliance-push";
+import { ecommercePriorPriceRuleDiscountsJanuary2027 } from "./ecommerce-prior-price-rule-discounts-january-2027";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
@@ -182,6 +185,9 @@ export const ARTICLES: Article[] = [
   lowerCaratGoldJewellery14k18k9kHallmark,
   upperLayerNbfcRbiListingRuleExplained,
   disinvestmentPsuStakeSaleOfsExplained,
+  deductionsOldTaxRegime80c80d80ccd1b,
+  revisedReturnFee234iTaxCompliancePush,
+  ecommercePriorPriceRuleDiscountsJanuary2027,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

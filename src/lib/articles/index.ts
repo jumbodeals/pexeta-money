@@ -94,6 +94,9 @@ import { swpSystematicWithdrawalPlanMonthlyIncome } from "./swp-systematic-withd
 import { deductionsOldTaxRegime80c80d80ccd1b } from "./deductions-old-tax-regime-80c-80d-80ccd-1b";
 import { revisedReturnFee234iTaxCompliancePush } from "./revised-return-fee-234i-tax-compliance-push";
 import { ecommercePriorPriceRuleDiscountsJanuary2027 } from "./ecommerce-prior-price-rule-discounts-january-2027";
+import { isCryptoLegalIndiaFiuRegistrationRules } from "./is-crypto-legal-india-fiu-registration-rules";
+import { forexCardVsDebitCreditCardAbroad } from "./forex-card-vs-debit-credit-card-abroad";
+import { year2026HouseholdsPaidMoreForMoney } from "./year-2026-households-paid-more-for-money";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
   fixedDepositInterestTdsInsurance,
@@ -188,6 +191,9 @@ export const ARTICLES: Article[] = [
   deductionsOldTaxRegime80c80d80ccd1b,
   revisedReturnFee234iTaxCompliancePush,
   ecommercePriorPriceRuleDiscountsJanuary2027,
+  isCryptoLegalIndiaFiuRegistrationRules,
+  forexCardVsDebitCreditCardAbroad,
+  year2026HouseholdsPaidMoreForMoney,
 ];
 
 export const articleBySlug = (s: string) => ARTICLES.find((a) => a.slug === s);

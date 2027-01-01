@@ -98,6 +98,8 @@ import { isCryptoLegalIndiaFiuRegistrationRules } from "./is-crypto-legal-india-
 import { forexCardVsDebitCreditCardAbroad } from "./forex-card-vs-debit-credit-card-abroad";
 import { stockSplitBonusIssueBuybackWhatHappens } from "./stock-split-bonus-issue-buyback-what-happens";
 import { travelInsuranceWhatItCoversWhenYouNeedIt } from "./travel-insurance-what-it-covers-when-you-need-it";
+import { incomeTaxAct2025NineMonthsInSalaried } from "./income-tax-act-2025-nine-months-in-salaried";
+import { whyIndianHouseholdsHoldGoldRealReturns } from "./why-indian-households-hold-gold-real-returns";
 import { year2026HouseholdsPaidMoreForMoney } from "./year-2026-households-paid-more-for-money";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -197,6 +199,8 @@ export const ARTICLES: Article[] = [
   forexCardVsDebitCreditCardAbroad,
   stockSplitBonusIssueBuybackWhatHappens,
   travelInsuranceWhatItCoversWhenYouNeedIt,
+  incomeTaxAct2025NineMonthsInSalaried,
+  whyIndianHouseholdsHoldGoldRealReturns,
   year2026HouseholdsPaidMoreForMoney,
 ];
 

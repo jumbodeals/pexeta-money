@@ -96,6 +96,8 @@ import { revisedReturnFee234iTaxCompliancePush } from "./revised-return-fee-234i
 import { ecommercePriorPriceRuleDiscountsJanuary2027 } from "./ecommerce-prior-price-rule-discounts-january-2027";
 import { isCryptoLegalIndiaFiuRegistrationRules } from "./is-crypto-legal-india-fiu-registration-rules";
 import { forexCardVsDebitCreditCardAbroad } from "./forex-card-vs-debit-credit-card-abroad";
+import { stockSplitBonusIssueBuybackWhatHappens } from "./stock-split-bonus-issue-buyback-what-happens";
+import { travelInsuranceWhatItCoversWhenYouNeedIt } from "./travel-insurance-what-it-covers-when-you-need-it";
 import { year2026HouseholdsPaidMoreForMoney } from "./year-2026-households-paid-more-for-money";
 export const ARTICLES: Article[] = [
   howHomeLoanEmiIsCalculated,
@@ -193,6 +195,8 @@ export const ARTICLES: Article[] = [
   ecommercePriorPriceRuleDiscountsJanuary2027,
   isCryptoLegalIndiaFiuRegistrationRules,
   forexCardVsDebitCreditCardAbroad,
+  stockSplitBonusIssueBuybackWhatHappens,
+  travelInsuranceWhatItCoversWhenYouNeedIt,
   year2026HouseholdsPaidMoreForMoney,
 ];
 
